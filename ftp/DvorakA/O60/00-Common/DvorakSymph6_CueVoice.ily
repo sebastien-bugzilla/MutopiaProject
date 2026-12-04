@@ -1735,12 +1735,12 @@ cueVoiceClarinettoIMvtI = \relative c {
 	}
 	s2.*6
 	% bar 27
-	<>^\markup {Ob.}
+	<>-\offset X-offset -2 ^\markup {Ob.}
 	s2.*2
 	% bars 29 - 32
 	\transpose a c' {
 		\relative c' {
-			<fis a>8-.-\rinforz <g b>-. <a c>-. q-. <g b>-. <fis a>-.
+			<fis a>8-.-\offset X-offset -1.5 -\rinforz <g b>-. <a c>-. q-. <g b>-. <fis a>-.
 			<g b>4-. <b, e>-. r
 			<< {
 				\InCueContext c'8-. d-. ees-. ees-. d-. c-.
@@ -1760,10 +1760,10 @@ cueVoiceClarinettoIMvtI = \relative c {
 	}
 	s2.*14
 	% bar 109
-	<>^\markup {Ob.}
+	<>-\offset X-offset -2 ^\markup {Ob.}
 	s2.*14
 	% bar 123
-	<>^\markup {Fg.}
+	<>-\offset X-offset -2 ^\markup {Fg.}
 	s2.*3
 	% bars 126 - 127
 	\transpose a c' {
@@ -1774,13 +1774,13 @@ cueVoiceClarinettoIMvtI = \relative c {
 	}
 	s2.*84
 	% bar 212
-	<>^\markup {Cor.}
+	<>-\offset X-offset -2 ^\markup {Cor.}
 	s2.*21
 	% bar 233
-	<>^\markup {Pos.}
+	<>-\offset X-offset -2 ^\markup {Pos.}
 	s2.*4
 	% bar 237
-	<>^\markup {Ob.}
+	<>-\offset X-offset -2 ^\markup {Ob.}
 	s2.*2
 	% bar 239
 	\transpose a c' {
@@ -1790,7 +1790,7 @@ cueVoiceClarinettoIMvtI = \relative c {
 	}
 	s2.*21
 	% bar 261
-	<>^\markup {Fl.}
+	<>-\offset X-offset -2 ^\markup {Fl.}
 	s2.*49
 	% bars 310 - 313
 	\transpose a c' {
@@ -1803,13 +1803,13 @@ cueVoiceClarinettoIMvtI = \relative c {
 	}
 	s2.*40
 	% bar 354
-	<>^\markup {Fg.}
+	<>-\offset X-offset -2 ^\markup {Fg.}
 	s2.*2
 	% bar 356
-	<>^\markup {Ob.}
+	<>-\offset X-offset -2 ^\markup {Ob.}
 	s2.*60
 	% bar 416
-	<>^\markup {Fl.,Ob.}
+	<>-\offset X-offset -2 ^\markup {\column { \lower #1.5 "Fl." "Ob."}}
 	s2.*14
 	% bar 430
 	<>^\markup {Cor.D}
@@ -1851,30 +1851,30 @@ cueVoiceClarinettoIMvtII = \relative c {
 		\relative c' {
 			r8^\markup {Vl.I.} bes(\p\< c cis\!)
 			d4(\f f~
-			f8) ees16(-\dimmarkup d \acciaccatura f8 ees8. d16)
+			f8) ees16(-\dimmarkup d \acciaccatura {\stemOffset #-2 f8 } ees8. d16)
 			\once \voiceTwo d8\p s s4
 		}
 	}
 	s2*4
 	% bar 23
-	<>^\markup {Fl.}
+	<>-\offset X-offset -2 ^\markup {Fl.}
 	s2*52
 	% bar 75
-	<>^\markup {Ob.I.}
+	<>-\offset X-offset -2 ^\markup {Ob.I.}
 	s2*5
 	% bars 80 - 81
-	c'4(\pp^\markup {Cl.II.} e)
+	c'4(-\offset X-offset -2 \pp^\markup {Cl.II.} e)
 	\once \voiceTwo f2
 	s2*4
 	% bar 86
 	\transpose bes c' {
 		\relative c''' {
-			r8^\markup {Fl.,Ob.} g16(\p\< a) a( bes) bes( c)\!
+			r8-\offset X-offset -1 ^\markup {\column {\lower #1.5 "Fl." "Ob."}} g16(\p\< a) a( bes) bes( c)\!
 		}
 	}
 	s2*8
 	% bar 95
-	<>^\markup {Ob.,Cor.}
+	<>-\offset X-offset -2 ^\markup {Ob.,Cor.}
 	s2*20
 	% bars 115 - 120
 	\transpose bes c' {
@@ -1904,7 +1904,7 @@ cueVoiceClarinettoIMvtII = \relative c {
 	% bar 142
 	\transpose bes c' {
 		\relative c''' {
-			bes4\pp(^\markup {Fl.} g8 c)
+			bes4\pp(-\offset X-offset -2 ^\markup {Fl.} g8 c)
 		}
 	}
 	s2*4
@@ -1916,15 +1916,15 @@ cueVoiceClarinettoIMvtII = \relative c {
 	% bars 156 - 157
 	\transpose bes c' {
 		\relative c'' {
-			r8^\markup {Ob.} <d b'>4(\p <c a'>16 <b~ g'>
-			<b d>8) s s4
+			r8-\offset X-offset -2 ^\markup {Ob.} <d b'>4(\p <c a'>16 <b~ g'>
+			\once \voiceOne <b d>8) s s4
 		}
 	}
 	s2*7
 	% bars 165 - 168
 	\transpose bes c' {
 		\relative c''' {
-			a16(^\markup {Fl.} bes32 a g16 a c a g f
+			a16(-\offset X-offset -2 ^\markup {Fl.} bes32 a g16 a c a g f
 			d ees a-> f ees c b c
 			f-> ees c a gis a d c
 			a f e f ees f c f)
@@ -1962,10 +1962,10 @@ cueVoiceClarinettoIMvtIII = \relative c {
 	a bes2
 	s2.*118
 	% bar 210
-	<>^\markup {Fl.I.}
+	<>-\offset X-offset #-2 ^\markup {Fl.I.}
 	s2.*4
 	% bar 214
-	<>^\markup {Fg.}
+	<>-\offset X-offset #-2 ^\markup {Fg.}
 	s2.*12
 	% bars 226 - 229
 	\transpose a c' {
@@ -2018,12 +2018,12 @@ cueVoiceClarinettoIMvtIII = \relative c {
 cueVoiceClarinettoIMvtIV = \relative c {
 	s4*1 s1*2
 	% bar 3
-	<>^\markup {Fg.II.}
+	<>-\offset X-offset #-2.5 ^\markup {Fg.II.}
 	s1*3
 	% bars 6 - 8
 	\transpose a c' {
 		\relative c' {
-			\clef bass r4^\markup {Fg.I.} cis8(\p b e4 a,)
+			\clef bass r4-\offset X-offset #-2 ^\markup {Fg.I.} cis8(\p b e4 a,)
 			b( gis a b)
 			cis( d8 cis b4) \clef treble s
 		}
@@ -2047,7 +2047,7 @@ cueVoiceClarinettoIMvtIV = \relative c {
 	% bar 53
 	\transpose a e' {
 		\relative c' {
-			r4^\markup {Cor.E} <g g'>2.\f
+			r4-\offset X-offset -1.5 ^\markup {Cor.E} <g g'>2.-\offset X-offset -1.5 \f
 		}
 	}
 	s1*24
@@ -2061,10 +2061,10 @@ cueVoiceClarinettoIMvtIV = \relative c {
 	}
 	s1*10
 	% bar 91
-	<>^\markup {Fg.}
+	<>-\offset X-offset -2 ^\markup {Fg.}
 	s1*16
 	% bar 107
-	<>^\markup {Fg.}
+	<>-\offset X-offset -2 ^\markup {Fg.}
 	s1*52
 	% bars 159 - 160
 	\transpose a c' {
@@ -2081,7 +2081,7 @@ cueVoiceClarinettoIMvtIV = \relative c {
 			d4 r r2
 		}
 	}
-	<>^\markup {Fg.}
+	<>-\offset X-offset -2 ^\markup {Fg.}
 	s1*6
 	% bars 203 - 205
 	\transpose a e' {
@@ -2099,7 +2099,7 @@ cueVoiceClarinettoIMvtIV = \relative c {
 			r4^\markup {Cor.E} g-. r c-.
 		}
 	}
-	<>^\markup {Fl.}
+	<>-\offset X-offset -2 ^\markup {Fl.}
 	s1*7
 	% bars 213 - 216
 	\transpose a c' {
@@ -2112,12 +2112,12 @@ cueVoiceClarinettoIMvtIV = \relative c {
 	}
 	s1*32
 	% bar 249
-	<>^\markup {Cor.I}
+	<>-\offset X-offset -2 ^\markup {Cor.I}
 	s1*4
 	% bar 253
 	\transpose a c' {
 		\relative c'' {
-			\tuplet 6/4 1 {b4(\p\<^\markup {Ob.} <b d> <d f>\! <f a>\> <e g> <d f>\!)}
+			\tuplet 3/2 2 {b4(\p\<-\offset X-offset 1 ^\markup {Ob.} <b d> <d f>\! <f a>-\tweak extra-offset #'(0 . -1.5) \> <e g> <d f>\!)}
 		}
 	}
 	s1*6
@@ -2130,7 +2130,7 @@ cueVoiceClarinettoIMvtIV = \relative c {
 	}
 	s1*50
 	% bar 312
-	<>^\markup {Vcl.,Cb.}
+	<>-\offset X-offset -2 ^\markup {\column {\lower #1.5 "Vcl." "Cb."}}
 	s1*2
 	% bars 314 - 320
 	\transpose a c' {
@@ -2146,7 +2146,7 @@ cueVoiceClarinettoIMvtIV = \relative c {
 	}
 	s1*12
 	% bar 333
-	<>^\markup {Fg.}
+	<>-\offset X-offset -2 ^\markup {Fg.}
 	s1*4
 	% bar 337
 	\transpose a e' {
@@ -2158,7 +2158,7 @@ cueVoiceClarinettoIMvtIV = \relative c {
 	% bars 364 - 365
 	\transpose a c' {
 		\relative c''' {
-			a8(\pp^\markup {Vl.} g' fis e) a,,( g' fis e)
+			a8(\pp-\offset X-offset -2 ^\markup {Vl.} g' fis e) a,,( g' fis e)
 			a,,(^\markup {Vla} g' fis e d cis b' a)
 		}
 	}
@@ -2180,13 +2180,13 @@ cueVoiceClarinettoIMvtIV = \relative c {
 	}
 	s1*39
 	% bar 417
-	<>^\markup {Cor.III,IV}
+	<>-\offset X-offset -1 ^\markup {Cor.III,IV}
 	s1*17
 	% bar 434
-	<>^\markup {Vl.I.}
+	<>-\offset X-offset -2 ^\markup {Vl.I.}
 	s1*18
 	% bar 452
-	<>^\markup {Vl.II.}
+	<>-\offset X-offset -2.8 ^\markup {Vl.II.}
 	s1*6
 	% bars 458 - 462
 	\transpose a c' {
@@ -2224,13 +2224,13 @@ cueVoiceClarinettoIIMvtI = \relative c {
 	\transpose a c' {
 		\relative c'' {
 			<< {
-				\InCueContext \oneVoice r4^\markup {Ob.} \voiceOne f( e
+				\InCueContext \oneVoice r4^\markup {Ob.} \voiceOne \shape #'((0 . 1)(0 . -0.3)(0 . -0.3)(0 . 1.5)) Slur f( e
 				d cis b)
 			} \\ {
 				\InCueContext s4 b2(~
 				b4 e, fis8 g)
 			}>>
-			<fis a>8-.-\rinforz <g b>-. <a c>-. q-. <g b>-. <fis a>-.
+			<fis a>8-.-\offset X-offset -1.5 -\rinforz <g b>-. <a c>-. q-. <g b>-. <fis a>-.
 			<g b>4-. <b, e>-. r
 			<< {
 				\InCueContext c'8-. d-. ees-. ees-. d-. c-.
@@ -2245,7 +2245,7 @@ cueVoiceClarinettoIIMvtI = \relative c {
 	\transpose a c' {
 		\relative c'' {
 			b2(^\markup {Ob.} ais4
-			b) r8 b-. cis-. dis-.
+			b) r8 b-.\< cis-. dis-.\!
 		}
 	}
 	s2.*17
@@ -2258,7 +2258,7 @@ cueVoiceClarinettoIIMvtI = \relative c {
 	}
 	s2.*9
 	% bar 123
-	<>^\markup {Fg.}
+	<>-\offset X-offset -2 ^\markup {Fg.}
 	s2.*3
 	% bars 126 - 127
 	\transpose a c' {
@@ -2271,7 +2271,7 @@ cueVoiceClarinettoIIMvtI = \relative c {
 	% bar 138
 	\transpose a c' {
 		\relative c' {
-			r4^\markup {Fl.,Ob.} <f des'>8-.\f <ges ees'>-. <aes f'>4
+			r4^\markup {Fl.,Ob.} <f des'>8-.-\offset X-offset -1.5 \f <ges ees'>-. <aes f'>4
 		}
 	}
 	s2.*16
@@ -2279,7 +2279,7 @@ cueVoiceClarinettoIIMvtI = \relative c {
 	a4\f^\markup {Cl.I.} c8( a) bes-. c-.
 	s2.*35
 	% bars 191 - 192
-	r4^\markup {Cl.I.} r a(\mp
+	r4_\markup {Cl.I.} r a(\mp
 	d8) r d r r4
 	s2.*2
 	% bars 195 - 196
@@ -2305,27 +2305,27 @@ cueVoiceClarinettoIIMvtI = \relative c {
 	}
 	s2.*19
 	% bar 233
-	<>^\markup {Pos.}
+	<>-\offset X-offset -2 ^\markup {Pos.}
 	s2.*4
 	% bars 237 - 239
 	\transpose a c' {
 		\relative c'' {
-			r4^\markup {Ob.} <bes g'>4(\pp <a f'>8 <g e'>)
+			r4-\offset X-offset -1 ^\markup {Ob.} <bes g'>4(\pp <a f'>8 <g e'>)
 			q2 r4
 			r4^\markup {Fl.} g'(\p f8 e)
 		}
 	}
 	s2.*21
 	% bar 261
-	<>^\markup {Fl.}
+	<>-\offset X-offset -2 ^\markup {Fl.}
 	s2.*10
 	% bar 271
-	<>^\markup {Fl.}
+	<>-\offset X-offset -2 ^\markup {Fl.}
 	s2.*39
 	% bars 310 - 313
 	\transpose a c' {
 		\relative c' {
-			r4^\markup {Archi} f-.->-\ffrinforz g-.->
+			r4-\offset X-offset -4 _\markup {Archi} f-.->-\ffrinforz g-.->
 			aes-.-> f-.-> g-.->
 			aes-.-> f-.-> g-.->
 			aes-.-> aes-.-> bes-.->
@@ -2341,10 +2341,10 @@ cueVoiceClarinettoIIMvtI = \relative c {
 	}
 	s2.*12
 	% bar 354
-	<>^\markup {Fg.}
+	<>-\offset X-offset -2 ^\markup {Fg.}
 	s2.*2
 	% bar 356
-	<>^\markup {Ob.}
+	<>-\offset X-offset -2 ^\markup {Ob.}
 	s2.*22
 	% bars 378 - 381
 	\transpose a c' {
@@ -2360,12 +2360,12 @@ cueVoiceClarinettoIIMvtI = \relative c {
 	des8-.\p^\markup {Cl.I.} ees-. f4 r
 	s2.*3
 	% bar 387
-	f8-.\p^\markup {Cl.I.} g-. aes4 r
+	f8-.\p-\offset X-offset -1 ^\markup {Cl.I.} g-. aes4 r
 	s2.*31
 	% bar 419 - 420
 	\transpose a d' {
 		\relative c'' {
-			<aes des>4(\p^\markup {Cor.D} <des! f> <f aes>)
+			<aes des>4(\p-\offset X-offset -5 ^\markup {Cor.D} <des! f> <f aes>)
 			<c ees>4.(-\dimmarkup <bes des>8 <aes c>4)
 		}
 	}
@@ -2407,16 +2407,16 @@ cueVoiceClarinettoIIMvtI = \relative c {
 	\transpose a c' {
 		\relative c'' {
 			r4^\markup {Ob.} cis(\pp d8 e
-			fis4) cis'(^\markup {Fl.} d8 e
+			fis4) cis'(\pp^\markup {Fl.} d8 e
 			fis2.)
 		}
 	}
 }
 cueVoiceClarinettoIIMvtII = \relative c {
-	<>^\markup {Ob.}
+	<>-\offset X-offset -2 ^\markup {Ob.}
 	s2
 	% bar 2
-	<>^\markup {Cl.I.}
+	<>-\offset X-offset -2 ^\markup {Cl.I.}
 	s2*3
 	% bar 5
 	<>^\markup {Archi}
@@ -2434,31 +2434,31 @@ cueVoiceClarinettoIIMvtII = \relative c {
 		\relative c'' {
 			bes,8(\p\<^\markup {Vl.I.} c cis\!) % mesure incomplete
 			d4(\f f~
-			f8) ees16(-\dimmarkup d \acciaccatura f8 ees8. d16)
+			f8) ees16(-\offset X-offset -1.5 -\dimmarkup d \acciaccatura {\stemOffset #-2 f8}  ees8. d16)
 			\once \voiceTwo d8 s s4
 		}
 	}
 	s2*4
 	% bar 23
-	<>^\markup {Fl.}
+	<>-\offset X-offset -2 ^\markup {Fl.}
 	s2*9
 	% bar 32 - 34
 	\transpose bes c' {
 		\relative c'' {
 			f8->\ff d-> bes16-. c-. d-. ees-.
 			f8-> fis-> g-> d->
-			\acciaccatura bes, <g' d'>4-> <g, d' bes' g'>4->\arpeggio
+			\acciaccatura {\stemOffset #-2 bes,} <g' d'>4-> <g, d' bes' g'>4->\arpeggio
 		}
 	}
 	s2*7
 	% bar 42
-	\tuplet 3/2 4 {d'8-.-\crescmarkup^\markup {Cl.I.} a'-. d-.} r4
+	\tuplet 3/2 4 {d'8-.-\crescmarkup-\offset X-offset -1 ^\markup {Cl.I.} a'-. d-.} r4
 	s2
 	% bar 44
-	\tuplet 3/2 4 {c,8-.-\dimmarkup^\markup {Cl.I.} g'-. c-.} r4
+	\tuplet 3/2 4 {c,8-.-\dimmarkup-\offset X-offset -1 ^\markup {Cl.I.} g'-. c-.} r4
 	s2*2
 	% bars 47 - 55
-	c8(\pp\<^\markup {Cl.I.} a'4 g16 f)\!
+	c8(\pp\<-\offset X-offset -2 ^\markup {Cl.I.} a'4 g16 f)\!
 	<< des2 {s8\> s s s\!}>>
 	c8( a'4 g16 f)
 	des2->(
@@ -2483,23 +2483,23 @@ cueVoiceClarinettoIIMvtII = \relative c {
 	}
 	s2*6
 	% bar 86
-	<>^\markup {Fl.,Ob.}
+	<>-\offset X-offset -2 ^\markup {\column {\lower #1.5 "Fl." "Ob."}}
 	s2*1
 	% bars 87 - 89
-	r16^\markup {Cl.I.} g,,(\f\< c e g c e g\!
+	r16^\markup {Cl.I.} g,,(-\offset X-offset -1.5 \f\< c e g c e g\!
 	g8\> f16 e g f e d)\!
 	g4.\pp r8
 	s2*1
 	% bars 91 - 93
 	r4^\markup {Cl.I.} r8 e(\p\<
-	cis g'\! e\> cis\!
+	cis g'\! e-\tweak extra-offset #'(0 . -0.9) \> cis\!
 	d) r r4
 	s2*1
 	% bars 95 - 97
 	\transpose bes c' {
 		\relative c'' {
 			<< {
-				\InCueContext d8->^\markup {Ob.} bes-> g16( a) bes-. c-.
+				\InCueContext d8->-\offset X-offset -3 ^\markup {Ob.} bes-> g16( a) bes-. c-.
 				d8-> bes-> g16( a) bes-. c-.
 				d8-> bes-> g16( a) bes-. c-.
 			} \\ {
@@ -2511,20 +2511,20 @@ cueVoiceClarinettoIIMvtII = \relative c {
 	}
 	s2*17
 	% bar 115
-	<>^\markup {Ob.}
+	<>-\offset X-offset -2 ^\markup {Ob.}
 	s2*2
 	% bar 117
-	<>^\markup {Fg.}
+	<>-\offset X-offset -2 ^\markup {Fg.}
 	s2*2
 	% bar 119
-	<>^\markup {Ob.}
+	<>-\offset X-offset -2 ^\markup {Ob.}
 	s2*2
 	% bar 121 - 123
 	ees2->(\pp^\markup {Cl.I.}
 	c4 f)
 	\transpose bes f' {
 		\relative c'' {
-			des4(\mf^\markup {Cor.F} bes8 ees)
+			des4(-\offset X-offset -1 \mf^\markup {Cor.F} bes8 ees)
 		}
 	}
 	s2*9
@@ -2550,14 +2550,14 @@ cueVoiceClarinettoIIMvtII = \relative c {
 	% bar 156
 	\transpose bes c' {
 		\relative c'' {
-			r8^\markup {Ob.} <d b'>4(\p <c a'>16 <b g'>)
+			r8-\offset X-offset -2.5 ^\markup {Ob.} <d b'>4(-\offset X-offset -0.5 \p <c a'>16 <b g'>)
 		}
 	}
 	s2*8
 	% bars 165 - 168
 	\transpose bes c' {
 		\relative c''' {
-			a16(^\markup {Fl.} bes32 a g16 a c a g f
+			a16(-\offset X-offset -2 ^\markup {Fl.} bes32 a g16 a c a g f
 			d ees-\dimmarkup a-> f ees c b c
 			f-> ees c a gis a d c
 			a f e f ees f c f)
@@ -2565,7 +2565,7 @@ cueVoiceClarinettoIIMvtII = \relative c {
 	}
 	s2*11
 	% bars 180 - 183
-	r8^\markup {Cl.I.} g'8(->\p e a
+	r8-\offset X-offset -2 ^\markup {Cl.I.} g'8(->\p e a
 	f d b g'~
 	g2\pp~
 	g4 gis)
@@ -2573,7 +2573,7 @@ cueVoiceClarinettoIIMvtII = \relative c {
 	% bars 193 - 196
 	\transpose bes f' {
 		\relative c'' {
-			g4.(\pp\<^\markup {Cor.I.} gis8\!
+			\hairpinShorten #'(0 . -1.5) g4.(\pp\<^\markup {Cor.I.} gis8\!
 			a)\noBeam c(\< a d~\!
 			d4.)\> c8\!~
 			c\noBeam % mesure incomplete
@@ -2591,7 +2591,7 @@ cueVoiceClarinettoIIMvtIII = \relative c {
 	<>^\markup {Archi}
 	s2.*18
 	% bar 86
-	<>^\markup {Ob.}
+	<>-\offset X-offset -2 ^\markup {Ob.}
 	s2.*2
 	% bar 88
 	<>^\markup {Archi}
@@ -2617,13 +2617,13 @@ cueVoiceClarinettoIIMvtIII = \relative c {
 	r g( bes)
 	s2.*4
 	% bar 210
-	<>^\markup {Fl.I.}
+	<>-\offset X-offset -2.3 ^\markup {Fl.I.}
 	s2.*4
 	% bar 214
-	<>^\markup {Fg.}
+	<>-\offset X-offset -2 ^\markup {Fg.I}
 	s2.*8
 	% bar 222
-	<>^\markup {Fl.Ob.}
+	<>-\offset X-offset -2 ^\markup {\column {\lower #1.5 "Fl." "Ob."}}
 	s2.*4
 	% bars 226 - 229
 	\transpose a c' {
@@ -2636,15 +2636,15 @@ cueVoiceClarinettoIIMvtIII = \relative c {
 	}
 	s2.*23
 	% bar 253
-	<>^\markup {Vl.I.}
+	<>-\offset X-offset -2.5 ^\markup {Vl.I.}
 	s2.*4
 	% bar 257
-	<>^\markup {Fl.I.}
+	<>-\offset X-offset -2.5 ^\markup {Fl.I.}
 	s2.*4
 	% bars 261 - 265
 	\transpose a c' {
 		\relative c''' {
-			a4( d, fis~
+			\shape #'((0 . -1)(0 . 0.3)(0 . 0.3)(0 . -1)) Slur a4( d, fis~
 			fis a d~
 			d cis b~
 			b a g)
@@ -2653,7 +2653,7 @@ cueVoiceClarinettoIIMvtIII = \relative c {
 	}
 	s2.*4
 	% bar 270
-	<>^\markup {Ob.I.,Fg.I}
+	<>-\offset X-offset -1 ^\markup {Ob.I.,Fg.I}
 	s2.*11
 	% bars 281 - 288
 	f4(\pp\<^\markup {Cl.I.} g8 e f4)
@@ -2669,7 +2669,7 @@ cueVoiceClarinettoIIMvtIII = \relative c {
 	<>^\markup {Archi}
 	s2.*18
 	% bar 370
-	<>^\markup {Ob.,Fg}
+	<>-\offset X-offset -2 ^\markup {\column {\lower #1.5 "Ob." "Fg."}}
 	s2.*2
 	% bar 372
 	<>^\markup {Archi}
@@ -2683,7 +2683,7 @@ cueVoiceClarinettoIIMvtIII = \relative c {
 	% bars 394 - 397
 	\transpose a c' {
 		\relative c''' {
-			r4^\markup {Fl.I.} a8(\mf gis a4)
+			r4-\offset X-offset -1.5 ^\markup {Fl.I.} a8(\mf gis a4)
 			r b8(-\crescmarkup ais b4)
 			r cis8( bis cis4)
 			r ees8( d! ees4)
@@ -2695,7 +2695,7 @@ cueVoiceClarinettoIIMvtIV = \relative c {
 	% bars 6 - 8
 	\transpose a c' {
 		\relative c' {
-			\clef bass r4^\markup {Fg.I.} cis8(\p b e4 a,)
+			\clef bass r4-\offset X-offset -1.5 ^\markup {Fg.I.} cis8(\p b e4 a,)
 			b( gis a b)
 			cis( d8 cis b4 fis'8 e) \clef treble
 		}
@@ -2719,7 +2719,7 @@ cueVoiceClarinettoIIMvtIV = \relative c {
 	% bar 53
 	\transpose a e' {
 		\relative c' {
-			r4^\markup {Cor.E} <g g'>2.\f
+			r4^\markup {Cor.E} <g g'>2.-\offset X-offset -1.8 \f
 		}
 	}
 	s1*15
@@ -2745,13 +2745,13 @@ cueVoiceClarinettoIIMvtIV = \relative c {
 	}
 	s1*10
 	% bar 91
-	<>^\markup {Fg.}
+	<>-\offset X-offset -2 ^\markup {Fg.}
 	s1*16
 	% bar 107
-	<>^\markup {Fg.}
+	<>-\offset X-offset -2 ^\markup {Fg.}
 	s1*45
 	% bar 152
-	<>^\markup {Cl.I.}
+	<>-\offset X-offset -2 ^\markup {Cl.I.}
 	s1*2
 	% bar 154
 	<>^\markup {Archi}
@@ -2759,7 +2759,7 @@ cueVoiceClarinettoIIMvtIV = \relative c {
 	% bars 159 - 160
 	\transpose a c' {
 		\relative c'' {
-			r4^\markup {Ob.} d(\p <f a> <e g>8 <d f>)
+			r4-\offset X-offset -1 ^\markup {Ob.} d(\p <f a> <e g>8 <d f>)
 			<d f>4\(( <c e>8 <b d>) <b d>4( <a c>8 <g b>)\)
 		}
 	}
@@ -2773,15 +2773,15 @@ cueVoiceClarinettoIIMvtIV = \relative c {
 	}
 	s1*9
 	% bar 175
-	<>^\markup {Pos.}
+	<>-\offset X-offset -2 ^\markup {Pos.}
 	s1*11
 	% bar 186
-	<>^\markup {Cl.I.}
+	<>-\offset X-offset -2 ^\markup {Cl.I.}
 	s1*5
 	% bars 191 - 194
 	\transpose a c' {
 		\relative c'' {
-			fis4(\p\<^\markup {Fl.I.} a\! bes\> g\!)
+			\hairpinShorten #'(-0.3 . -1) fis4(\p\<^\markup {Fl.I.} a\! bes\> g\!)
 			fis1(
 			g
 			a2 d)
@@ -2802,7 +2802,7 @@ cueVoiceClarinettoIIMvtIV = \relative c {
 		\relative c'' {
 			r4^\markup {Fl.I.} fis-.\mf r b-.
 			s1
-			r4^\markup {Fl.I.} b-.\mf r e-.
+			r4-\offset X-offset -1 ^\markup {Fl.I.} b-.\mf r e-.
 			s1
 			r4^\markup {Fl.,Ob.} b,-.\mf r e-.
 		}
@@ -2818,25 +2818,25 @@ cueVoiceClarinettoIIMvtIV = \relative c {
 	}
 	s1*33
 	% bar 249
-	<>^\markup {Cor.I}
+	<>-\offset X-offset -2 ^\markup {Cor.I}
 	s1*4
 	% bar 253 - 254
 	\transpose a c' {
 		\relative c'' {
-			\tuplet 6/4 1 {b4(\p\<^\markup {Ob.} <b d> <d f>\! <f a>\> <e g> <d f>\!)}
+			\tuplet 3/2 2 {b4(\p\<-\offset X-offset 1 ^\markup {Ob.} <b d> <d f>\! <f a>-\tweak extra-offset #'(0 . -1.3) \> <e g> <d f>\!)}
 		}
 	}
-	\tuplet 6/4 1 {g,4(\p^\markup {Cl.I.} bes des f ees des)}
+	\tuplet 3/2 2 {g,4(\p^\markup {Cl.I.} bes des f ees des)}
 	s1*5
 	% bar 260
-	<>^\markup {Ob.}
+	<>-\offset X-offset -2 ^\markup {Ob.}
 	s1*6
 	% bars 266 - 271
 	r4^\markup {Cl.I.} r8 f-.\f des-. c-. bes-. f-.
 	a2-> bes->
 	r4 r8 f'-.\fz c-. bes-. aes-. f-.
 	g2-> aes->
-	r4 r8 f'-.\fz d-. c-. b-. g-.
+	r4 r8 f'-.-\offset X-offset -1 \fz d-. c-. b-. g-.
 	a!2-> b4.-> r8
 	s1*40
 	% bar 312
@@ -2865,7 +2865,7 @@ cueVoiceClarinettoIIMvtIV = \relative c {
 	}
 	s1*7
 	% bar 333
-	<>^\markup {Fg.}
+	<>-\offset X-offset -2 ^\markup {Fg.}
 	s1*4
 	% bar 337
 	\transpose a e' {
@@ -2877,7 +2877,7 @@ cueVoiceClarinettoIIMvtIV = \relative c {
 	% bars 364 - 365
 	\transpose a c' {
 		\relative c''' {
-			a8(\pp^\markup {Vl.} g' fis e) a,,( g' fis e)
+			a8(\pp-\offset X-offset -2 ^\markup {Vl.} g' fis e) a,,( g' fis e)
 			a,,(\pp^\markup {Vla} g' fis e d cis b' a)
 		}
 	}

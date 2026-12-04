@@ -84,7 +84,7 @@ musicClarinettoIIMvtIII = \relative c'' {
 		g-. r g-.
 		f-. r r
 % Bars 61 to 65
-		r g\f-. aes!-.
+		r g\f-. aes-.
 		ees'2\ff-> des4->~
 		des c2->
 		R2.*8
@@ -129,7 +129,7 @@ musicClarinettoIIMvtIII = \relative c'' {
 		R2.*2
 % Bars 101 to 105
 	
-		r4 bes'-.\pp r
+		r4 bes'!-.\pp r
 		bes-. r bes-.
 		r ces2
 		r4 ces2_\pocoapococrescendo
@@ -148,19 +148,19 @@ musicClarinettoIIMvtIII = \relative c'' {
 % Bars 116 to 120
 		e-. dis-. dis-.
 		e-. dis-. dis-.\!
-		\startMeasureCount e-. e-._\semprecresc e-.
+		e-. e-._\semprecresc e-.
 		e-. e-. e-.
 		e-.\fz e-. e-.
 % Bars 121 to 125
 		e-.\fz e-. e-.
-		e-.\fz e-. e-. \stopMeasureCount
+		e-.\fz e-. e-. 
 		ees!-.\fz ees-. ees-.
 		dis(\ff e) dis(
 		e) dis( e)
 % Bars 126 to 130
 		dis( e) dis(
 		e) dis( e)
-		c2_\ffgrandioso c4~
+		c2\ff c4~
 		c c2
 		c2  c4~
 % Bars 131 to 135
@@ -188,7 +188,7 @@ musicClarinettoIIMvtIII = \relative c'' {
 			aes r r
 		}
 		{
-			\startMeasureCountAt #2 c2.\f\>
+			c2.\f\>
 		}
 	}
 	c
@@ -197,7 +197,7 @@ musicClarinettoIIMvtIII = \relative c'' {
 % Bars 151 to 155
 	c_\dimmarkup
 	c
-	c \attaccatrio \stopMeasureCount \bar ".|:-||" \key f \major \break
+	c \bar ".|:-||" \key f \major \break
 	\repeat volta 2 {
 		\time 3/4 \trioPart a
 		R2.
@@ -212,7 +212,7 @@ musicClarinettoIIMvtIII = \relative c'' {
 		bes~
 		bes\pp
 		bes->\p
-		\mmrnDown R
+		R
 % Bars 166 to 170
 		bes\p(
 		c\<
@@ -233,7 +233,7 @@ musicClarinettoIIMvtIII = \relative c'' {
 		bes4-.\< c-. d-.\!
 % Bars 181 to 185
 		c2.
-		bes\f~
+		bes\fz~
 		bes~\>
 		bes~
 		bes2\! r4
@@ -256,7 +256,7 @@ musicClarinettoIIMvtIII = \relative c'' {
 	}
 	\mmrPos #-4 R \no
 	R2.
-	\ni \mmrPos #-4 R2.
+	\ni \mmrPos #-6 R2.
 	\mmrPos #-4 R \no
 % Bars 206 to 210
 	R2.*20
@@ -271,7 +271,7 @@ musicClarinettoIIMvtIII = \relative c'' {
 	\mmrPos #-4 R
 	\mmrPos #-4 R
 	\mmrPos #-4 R \no
-	a,4(\p d f
+	a,4(-\offset X-offset -1.6 \p d f
 % Bars 231 to 235
 	a d f~
 	f2 e4
@@ -283,10 +283,10 @@ musicClarinettoIIMvtIII = \relative c'' {
 	bes a g)
 	f( a d
 	c2.)
-	\once \stemUp bes4( a g
+	bes4( a g
 % Bars 241 to 245
 	f g e)
-	d2.\pp(~
+	\shape #'((0 . 0.1)(0 . 0.5)(0 . 0.5)(0 . 0.1)) Slur \dynEO #'(0 . -8.7) d2.^\pp(~
 	d~
 	d
 	cis)
@@ -443,7 +443,7 @@ musicClarinettoIIMvtIII = \relative c'' {
 	R2.*2
 	
 % Bars 386 to 390
-	r4 bes'-.\pp r
+	r4 bes'!-.\pp r
 	bes-. r bes-.
 	r ces2
 	r4 ces2_\pocoapococresc
@@ -462,24 +462,24 @@ musicClarinettoIIMvtIII = \relative c'' {
 	e-. dis-. dis-.
 % Bars 401 to 405
 	e-. dis-. dis-.\!
-	\startMeasureCountAt #1 e-.\fz e-. e-.
+	e-.\fz e-. e-.
 	e-.\fz e-. e-.
 	e-.\fz e-. e-.
 	e-.\fz e-. e-.
 % Bars 406 to 410
-	e-.\fz e-. e-. \stopMeasureCount
+	e-.\fz e-. e-.
 	ees!-.\fz ees-. ees-.
 	dis(\ff e) dis(
 	e) dis( e)
 	dis( e) dis(
 % Bars 411 to 415
 	e) dis( e)
-	c2_\ffgrandioso  c4~
+	c2\ff c4~
 	c c2
 	c2 c4~
 	c c2
 % Bars 416 to 420
-	ees2 ees4~
+	ees!2 ees4~
 	ees ees2
 	f4-. ees-. ees-.
 	f-. ees-. ees-.
@@ -494,7 +494,7 @@ musicClarinettoIIMvtIII = \relative c'' {
 	c4-. c-. c-.
 	c-. c-. c-.
 	c-. c2->
-	aes4-. c-. aes-.
+	\tempoXoffset #-1 aes4-. c-. aes-.
 	aes-. c-. aes-.
 % Bars 431 to 435
 	c-. c2->

@@ -22,7 +22,7 @@
 \include "./00-Common/DvorakSymph6_NameVoice.ily"
 \include "./00-Common/DvorakSymph6_CueVoice.ily"
 \include "./00-Common/DvorakSymph6_Tempi.ily"
-%\include "./00-Common/DvorakSymph6_Format_Part03_clarinetton.ily"
+\include "./00-Common/DvorakSymph6_Format_Part03_Clarinetti.ily"
 \include "./01-Mvt1/m01_v05_music_ClarinettoI.ily"
 \include "./02-Mvt2/m02_v05_music_ClarinettoI.ily"
 \include "./03-Mvt3/m03_v05_music_ClarinettoI.ily"
@@ -39,24 +39,24 @@
 		subtitle = \markup { 
 			\abs-fontsize #12 \sans
 			\center-column {
-				"Part for clarinetton"
+				"Part for clarinetti"
 			}
 		}
 		subsubtitle = \markup { 
-			"Antonín Dvořák — Symphony No. 6 in D Major Op.60 (B.112) — clarinetton"
+			"Antonín Dvořák — Symphony No. 6 in D Major Op.60 (B.112) — Clarinetti"
 		}
 		instrument = \markup {
-			"clarinetton"
+			""
 		}
 	}
 	\score {
 		\new Staff <<
-%			\new Voice {
-%				\formatClarinettoIMvtI
-%			}
-%			\new Voice {
-%				\keepWithTag #'(clarinettoI) \tempiPartMvtI
-%			}
+			\new Voice {
+				\formatClarinettoIMvtI
+			}
+			\new Voice {
+				\keepWithTag #'(clarinettoI) \tempiPartMvtI
+			}
 			\new Voice {
 				\InCueContext \cueVoiceClarinettoIMvtI
 			}
@@ -75,12 +75,12 @@
 	}
 	\score {
 		\new Staff <<
-%			\new Voice {
-%				\formatClarinettoIMvtII
-%			}
-%			\new Voice {
-%				\keepWithTag #'(clarinettoI) \tempiPartMvtII
-%			}
+			\new Voice {
+				\formatClarinettoIMvtII
+			}
+			\new Voice {
+				\keepWithTag #'(clarinettoI) \tempiPartMvtII
+			}
 			\new Voice {
 				\InCueContext \cueVoiceClarinettoIMvtII
 			}
@@ -91,20 +91,28 @@
 		\header {
 			breakbefore = ##f
 			piece = \markup {
-				\bold 2.
+				\vspace #1.3 \bold 2.
 			}
 		}
 		\layout {
 		}
 	}
+	\pageBreak
+	\markup {
+		\vspace #25.35
+		\abs-fontsize #20
+		\fill-line {
+			"This page left blank to facilitate page turns."
+		}
+	}
 	\score {
 		\new Staff <<
-%			\new Voice {
-%				\formatClarinettoIMvtIII
-%			}
-%			\new Voice {
-%				\keepWithTag #'(clarinettoI) \tempiPartMvtIII
-%			}
+			\new Voice {
+				\formatClarinettoIMvtIII
+			}
+			\new Voice {
+				\keepWithTag #'(clarinettoI) \tempiPartMvtIII
+			}
 			\new Voice {
 				\InCueContext \cueVoiceClarinettoIMvtIII
 			}
@@ -113,7 +121,7 @@
 			}
 		>>
 		\header {
-			breakbefore = ##f
+			breakbefore = ##t
 			piece = \markup {
 				\bold { 3. Scherzo. (Furiant.)}
 			}
@@ -123,12 +131,12 @@
 	}
 	\score {
 		\new Staff <<
-%			\new Voice {
-%				\formatClarinettoIMvtIV
-%			}
-%			\new Voice {
-%				\keepWithTag #'(clarinettoI) \tempiPartMvtIV
-%			}
+			\new Voice {
+				\formatClarinettoIMvtIV
+			}
+			\new Voice {
+				\keepWithTag #'(clarinettoI) \tempiPartMvtIV
+			}
 			\new Voice {
 				\InCueContext \cueVoiceClarinettoIMvtIV
 			}
@@ -139,20 +147,28 @@
 		\header {
 			breakbefore = ##f
 			piece = \markup {
-				\bold { 4. Finale }
+				\vspace #1.6 \bold { 4. Finale }
 			}
 		}
 		\layout {
 		}
 	}
+	\pageBreak
+	\markup {
+		\vspace #25.35
+		\abs-fontsize #20
+		\fill-line {
+			"This page left blank to facilitate page turns."
+		}
+	}
 	\score {
 		\new Staff <<
-%			\new Voice {
-%				\formatClarinettoIIMvtI
-%			}
-%			\new Voice {
-%				\keepWithTag #'(clarinettoII) \tempiPartMvtI
-%			}
+			\new Voice {
+				\formatClarinettoIIMvtI
+			}
+			\new Voice {
+				\keepWithTag #'(clarinettoII) \tempiPartMvtI
+			}
 			\new Voice {
 				\InCueContext \cueVoiceClarinettoIIMvtI
 			}
@@ -171,12 +187,12 @@
 	}
 	\score {
 		\new Staff <<
-%			\new Voice {
-%				\formatClarinettoIIMvtII
-%			}
-%			\new Voice {
-%				\keepWithTag #'(clarinettoII) \tempiPartMvtII
-%			}
+			\new Voice {
+				\formatClarinettoIIMvtII
+			}
+			\new Voice {
+				\keepWithTag #'(clarinettoII) \tempiPartMvtII
+			}
 			\new Voice {
 				\InCueContext \cueVoiceClarinettoIIMvtII
 			}
@@ -187,7 +203,7 @@
 		\header {
 			breakbefore = ##f
 			piece = \markup {
-				\bold 2.
+				\vspace #1.7 \bold 2.
 			}
 		}
 		\layout {
@@ -195,12 +211,12 @@
 	}
 	\score {
 		\new Staff <<
-%			\new Voice {
-%				\formatClarinettoIIMvtIII
-%			}
-%			\new Voice {
-%				\keepWithTag #'(clarinettoII) \tempiPartMvtIII
-%			}
+			\new Voice {
+				\formatClarinettoIIMvtIII
+			}
+			\new Voice {
+				\keepWithTag #'(clarinettoII) \tempiPartMvtIII
+			}
 			\new Voice {
 				\InCueContext \cueVoiceClarinettoIIMvtIII
 			}
@@ -211,7 +227,7 @@
 		\header {
 			breakbefore = ##f
 			piece = \markup {
-				\bold { 3. Scherzo. (Furiant.)}
+				\vspace #0.9 \bold { 3. Scherzo. (Furiant.)}
 			}
 		}
 		\layout {
@@ -219,12 +235,12 @@
 	}
 	\score {
 		\new Staff <<
-%			\new Voice {
-%				\formatClarinettoIIMvtIV
-%			}
-%			\new Voice {
-%				\keepWithTag #'(clarinettoII) \tempiPartMvtIV
-%			}
+			\new Voice {
+				\formatClarinettoIIMvtIV
+			}
+			\new Voice {
+				\keepWithTag #'(clarinettoII) \tempiPartMvtIV
+			}
 			\new Voice {
 				\InCueContext \cueVoiceClarinettoIIMvtIV
 			}
@@ -235,7 +251,7 @@
 		\header {
 			breakbefore = ##f
 			piece = \markup {
-				\bold {4. Finale.}
+				\vspace #1.2 \bold {4. Finale.}
 			}
 		}
 		\layout {

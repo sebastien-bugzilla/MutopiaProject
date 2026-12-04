@@ -221,7 +221,7 @@ musicOboeIMvtIII = \relative c''' {
 		<< g(\< {s4 s s\!}>>
 % Bars 181 to 185
 		fis2.) \partCombineAutomatic
-		bes\f~
+		bes\fz~
 		bes~\>
 		bes~
 		bes2\! r4

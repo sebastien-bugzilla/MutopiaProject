@@ -45,7 +45,7 @@ musicClarinettoIIMvtI = \relative c'' {
 		f-. aes!-.\fz f-.
 % Bars 36 to 40
 		bes\fz-. bes-. bes-.\fz
-		ees,4-. d8-. aes'!-. g-. f-. 
+		ees,4 d8-. aes'!-. g-. f-. 
 		aes\fz r f4-. aes-.\fz
 		f-. aes!-. \tweak extra-offset #'(0 . 0.5) \fz f-.
 		bes-.\fz bes-. bes-.\fz
@@ -328,8 +328,8 @@ musicClarinettoIIMvtI = \relative c'' {
 	
 	R2.
 	r4 r8 c-.\pp d-. e-.
-	R2.*2
-	
+	\optionalBracketPosition #'(-3 . 0) \startOptionalMaterial b4 \optionalBracketPosition #'(-3 . 0) \stopOptionalMaterial r r
+	R2.
 % Bars 276 to 280
 	R2.
 	r4 r8 c-. d-. e-.
@@ -469,7 +469,7 @@ musicClarinettoIIMvtI = \relative c'' {
 	r4 f4.(\f\< f'8)\!
 	\shape #'((0 . 0)(0 . 0.5)(0 . 0.5)(0 . 0)) Slur f2->( e4
 % Bars 401 to 405
-	f4) r r
+	f4)-. r r
 	des2.\fz
 	des4 r r
 	bes2(-\tweak X-offset 0.3 \fz aes8 ges
@@ -585,7 +585,7 @@ musicClarinettoIIMvtI = \relative c'' {
 	e e e
 	f4.\ff-^ c-^
 	c-^ d-^~
-	d4-. c-. f-.
+	d4 c-. f-.
 % Bars 506 to 510
 	bes,-. e-. a,-.
 	f'4. r8 r4

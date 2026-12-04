@@ -343,8 +343,8 @@ musicClarinettoIIMvtIV = \relative c'' {
 	R1
 % Bars 326 to 330
 	f,4(-\tweak X-offset #-2 \p ees d c)
-	d( f' e! ees)
-	d8( bes' a! g f g ees f
+	d( f' e! ees
+	d8) bes'( a! g f g ees f
 	d4) bes-. r2
 	R1*8
 % Bars 331 to 335
@@ -437,7 +437,7 @@ musicClarinettoIIMvtIV = \relative c'' {
 % Bars 411 to 415
 	fis1->)~
 	fis2 g4( f~
-	f2) g2(
+	f2) g2(->
 	f4) r r2
 	R1*3
 % Bars 416 to 420

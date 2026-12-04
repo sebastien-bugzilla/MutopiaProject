@@ -93,7 +93,7 @@ nameOboeIIMvtIV = {
 nameClarinettoIMvtI = {
 	\set Staff.instrumentName = \markup {
 		\center-column {
-			\lower #1 "Klarinette I" "in A"
+			\lower #1 "Clarinetto I" "in A"
 		}
 	}
 	\set Staff.shortInstrumentName = ""
@@ -102,8 +102,7 @@ nameClarinettoIMvtI = {
 nameClarinettoIMvtII = {
 	\set Staff.instrumentName = \markup {
 		\center-column {
-			\line {\lower #1 "Klarinette I"}
-			\line { "in B" \fontsize #-2 \general-align #Y #DOWN \flat }
+			\lower #1 "Clarinetto I" \concat { "in B" \text-flat }
 		}
 	}
 	\set Staff.shortInstrumentName = ""
@@ -112,7 +111,7 @@ nameClarinettoIMvtII = {
 nameClarinettoIMvtIII = {
 	\set Staff.instrumentName = \markup {
 		\center-column {
-			\lower #1 "Klarinette I" "in A "
+			\lower #1 "Clarinetto I" "in A "
 		}
 	}
 	\set Staff.shortInstrumentName = ""
@@ -121,7 +120,7 @@ nameClarinettoIMvtIII = {
 nameClarinettoIMvtIV = {
 	\set Staff.instrumentName = \markup {
 		\center-column {
-			\lower #1 "Klarinette I" "in A"
+			\lower #1 "Clarinetto I" "in A"
 		}
 	}
 	\set Staff.shortInstrumentName = ""
@@ -130,7 +129,7 @@ nameClarinettoIMvtIV = {
 nameClarinettoIIMvtI = {
 	\set Staff.instrumentName = \markup {
 		\center-column {
-			\lower #1 "Klarinette II" "in A"
+			\lower #1 "Clarinetto II" "in A"
 		}
 	}
 	\set Staff.shortInstrumentName = ""
@@ -139,8 +138,7 @@ nameClarinettoIIMvtI = {
 nameClarinettoIIMvtII = {
 	\set Staff.instrumentName = \markup {
 		\center-column {
-			\line {\lower #1 "Klarinette I"}
-			\line { "in B" \fontsize #-2 \general-align #Y #DOWN \flat }
+			\lower #1 "Clarinetto II" \concat { "in B" \text-flat }
 		}
 	}
 	\set Staff.shortInstrumentName = ""
@@ -149,7 +147,7 @@ nameClarinettoIIMvtII = {
 nameClarinettoIIMvtIII = {
 	\set Staff.instrumentName = \markup {
 		\center-column {
-			\lower #1 "Klarinette II" "in A"
+			\lower #1 "Clarinetto II" "in A"
 		}
 	}
 	\set Staff.shortInstrumentName = ""
@@ -158,7 +156,7 @@ nameClarinettoIIMvtIII = {
 nameClarinettoIIMvtIV = {
 	\set Staff.instrumentName = \markup {
 		\center-column {
-			\lower #1 "Klarinette II" "in A"
+			\lower #1 "Clarinetto II" "in A"
 		}
 	}
 	\set Staff.shortInstrumentName = ""

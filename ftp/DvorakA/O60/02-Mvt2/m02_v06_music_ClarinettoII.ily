@@ -34,14 +34,14 @@ musicClarinettoIIMvtII = \relative c'' {
 	fis8 a g fis)
 	fis4 e\<(
 	d8)\! r r4
-	R2*3
+	\tempoXoffset #-2 \mmrLength #11 \mmrnDown R2*3
 	
 % Bars 31 to 35
 	
 	\ni \mmrPos #-6 R2
 	\mmrPos #-4 R
-	\mmrPos #8 R \no \section \mark \default
-	r4 gis\pp--
+	\mmrPos #-11 R \no \section \mark \default
+	\tempoXoffset #1 r4 gis\pp--
 % Bars 36 to 40
 	gis-- gis--
 	gis-- gis--
@@ -75,11 +75,11 @@ musicClarinettoIIMvtII = \relative c'' {
 % Bars 61 to 65
 	a\pp r
 	a r
-	r8^\solo d(\p b e
-	d)\< \stemUp b4 b8\!~
+	r8 d(\p b e
+	d)\< b4 b8\!~
 	b16\f b8 b b b16~
 % Bars 66 to 70
-	b8. \stemNeutral r16 r4
+	b8. r16 r4
 	R2*6
 	
 	
@@ -104,13 +104,13 @@ musicClarinettoIIMvtII = \relative c'' {
 	
 % Bars 86 to 90
 	
-	\ni \mmrPos #-4 R2
+	\ni \mmrPos #-8 R2
 	\mmrPos #-4 R \mark \default
 	\mmrPos #-4 R \no
 	R2
 % Bars 91 to 95
 	\ni \mmrPos #-4 R2
-	\mmrPos #-4 R
+	\mmrPos #-5 R
 	\mmrPos #-4 R \no
 	R2
 	\ni \mmrPos #-4 R2
@@ -149,9 +149,9 @@ musicClarinettoIIMvtII = \relative c'' {
 	gis4 gis
 	gis gis
 	gis8\f gis gis gis
-	gis16-.\< b-. b-. b-. \stemUp b-. b-. b-. b-.\! 
+	gis16-.\< b-. b-. b-. b-. b-. b-. b-.\! 
 % Bars 131 to 135
-	b\ff \stemNeutral r r8 r4
+	b\ff r r8 r4
 	R2
 	\ni \mmrPos #-4 R2
 	\mmrPos #-4 R \no
@@ -181,7 +181,7 @@ musicClarinettoIIMvtII = \relative c'' {
 	R2*2
 	
 % Bars 156 to 160
-	\ni \mmrPos #-4 R2 \no
+	\ni \mmrPos #-6 R2 \no
 	r8 e,4->\p( d16 cis
 	c!8) r r4
 	r8 e4\pp( d16 c!~
@@ -194,9 +194,9 @@ musicClarinettoIIMvtII = \relative c'' {
 	\ni \mmrPos #-4 R2
 % Bars 166 to 170
 	\mmrPos #-4 R
-	\mmrPos #4 R
+	\mmrPos #-7 R
 	\mmrPos #-6 R \no \mark \default
-	r8 c'4(\p g16 e)
+	\restEsw #'(-2.5 . 0) r8 c'4(\p g16 e)
 	e8 r r4
 % Bars 171 to 175
 	r8 c'4( g16 e)

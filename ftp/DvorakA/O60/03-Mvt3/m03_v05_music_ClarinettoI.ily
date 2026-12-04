@@ -10,7 +10,7 @@ musicClarinettoIMvtIII = \relative c'' {
 	\transposition a
 % Bars 1 to 5
 	\repeat volta 2 {
-		R2.*4
+		\mmrLength #23 \mmrnDown R2.*4
 	
 	
 	
@@ -32,7 +32,7 @@ musicClarinettoIMvtIII = \relative c'' {
 		R2.*2
 	
 		g4-. g8( fis g4)
-		aes-. f8( e f4)
+		aes-. f!8( e f4)
 % Bars 21 to 25
 		c4-. c8( b c4)
 		f-. f,8( e f4)
@@ -126,7 +126,7 @@ musicClarinettoIMvtIII = \relative c'' {
 		R2.*2
 % Bars 101 to 105
 	
-		r4 des!-. r
+		r4 des!\pp-. r
 		des-. r des-.
 		r ces2
 		r4 ces2_\pocoapococresc
@@ -145,7 +145,7 @@ musicClarinettoIMvtIII = \relative c'' {
 % Bars 116 to 120
 		gis-. fis-. fis-.
 		gis-. fis-. fis-.\!
-		aes!-. g!-._\semprecresc g-.
+		aes!-. g!-.-\offset X-offset -1 -\sempre_cresc g-.
 		a-.\fz g-. g-.
 		a-.\fz g-. g-.
 % Bars 121 to 125
@@ -157,7 +157,7 @@ musicClarinettoIMvtIII = \relative c'' {
 % Bars 126 to 130
 		dis( e) dis(
 		e) dis( e)
-		e(_\ffgrandioso f) e(
+		e(\ff f) e(
 		f) e( f)
 		g-. f8( e f4)
 % Bars 131 to 135
@@ -185,7 +185,7 @@ musicClarinettoIMvtIII = \relative c'' {
 			f r r 
 		}
 		{
-			\startMeasureCountAt 2 f2.\f\>
+			f2.\f\>
 		}
 	}
 	f
@@ -194,10 +194,10 @@ musicClarinettoIMvtIII = \relative c'' {
 % Bars 151 to 155
 	f_\dimmarkup
 	f
-	f \attaccatrioDown \stopMeasureCount \bar ".|:-||" \key f \major \break
+	f \bar ".|:-||" \key f \major \break
 	\repeat volta 2 {
 		\time 3/4 \trioPart c\fp
-		R2.
+		\mmrnDown R2.
 % Bars 156 to 160
 		c(\p
 		d\<
@@ -230,7 +230,7 @@ musicClarinettoIMvtIII = \relative c'' {
 		d4-.\< ees-. f-.\!
 % Bars 181 to 185
 		ees2.
-		bes'\f~
+		bes'\fz~
 		bes~\>
 		bes~
 		bes2(\! a4)
@@ -257,7 +257,7 @@ musicClarinettoIMvtIII = \relative c'' {
 	}
 	c4) r r
 	R2.
-	r4 bes(\p d)
+	r4 bes(-\offset X-offset 0.5 \p d)
 	r g( bes)
 % Bars 206 to 210
 	R2.*20
@@ -316,7 +316,7 @@ musicClarinettoIMvtIII = \relative c'' {
 	\mmrPos #-4 R
 	\mmrPos #-4 R \no 
 % Bars 266 to 270
-	bes2(_\pdim c4
+	\markEO #'(-1.5 . -8.2) bes2(^\pdim c4
 	d e! f)
 	c2.~
 	c4 r r
@@ -331,14 +331,14 @@ musicClarinettoIMvtIII = \relative c'' {
 	\mmrPos #-4 R \no
 % Bars 281 to 285
 	\startMeasureCountAt 1 f4(\pp g8 e f4)
-	f( g8\< e f4)
+	\tempoEO #'(0 . -0.2) f( g8\< e f4)
 	f( g8 e f4)
 	f( g8 e f4)\!
 	f(\f g8 e f4)
 % Bars 286 to 290
 	f( g8 e f4)
 	f( g8 e f4)
-	f( g8 e f4) \stopMeasureCount \section \key f \minor
+	f( g8 e f4) \stopMeasureCount \section \key f \minor \break
 	e(->\f f8) r e4(->
 	f8) r e4(-> f8) r
 % Bars 291 to 295
@@ -357,7 +357,7 @@ musicClarinettoIMvtIII = \relative c'' {
 	R2.*2
 	
 	g4-. g8( fis g4)
-	aes-. f8( e f4)
+	aes-. f!8( e f4)
 	c4-. c8( b c4)
 % Bars 306 to 310
 	f-. f,8( e f4)
@@ -483,7 +483,7 @@ musicClarinettoIMvtIII = \relative c'' {
 	dis( e) dis(
 % Bars 411 to 415
 	e) dis( e)
-	e(_\ffgrandioso f) e(
+	e(\ff f) e(
 	f) e( f)
 	g-. f8( e f4)
 	g-. f8( e f4)

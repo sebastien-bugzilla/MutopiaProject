@@ -10,7 +10,7 @@ musicClarinettoIIMvtIV = \relative c'' {
 	\transposition a
 	\partial 4 r4
 % Bars 1 to 5
-	R1*5
+	\mmrLength #21 R1*5
 % Bars 6 to 10
 	\ni \mmrPos #-4 R1
 	\mmrPos #-4 R
@@ -26,13 +26,13 @@ musicClarinettoIIMvtIV = \relative c'' {
 	
 	
 	
-	\ni \mmrPos #-6 R1 \no
+	\ni \mmrPos #-7 R1 \no
 % Bars 21 to 25
 	b4.\f b8 b4-. e-.
 	dis r r2
 	fis4. fis8\< fis4-. \once \stemUp bes!-.\!
 	a r r2
-	R1*3
+	\tempoXoffset #-1 R1*3
 % Bars 26 to 30
 	
 	
@@ -48,7 +48,7 @@ musicClarinettoIIMvtIV = \relative c'' {
 % Bars 36 to 40
 	e\!-^~
 	e2. e4-. \mark \default
-	f8_\ffgrandioso\noBeam \stemUp a,( c bes \stemNeutral a g f e)
+	f8\ff\noBeam \stemUp a,( c bes \stemNeutral a g f e)
 	d( e f e d c bes c)
 	a r f'( g a bes c bes)
 % Bars 41 to 45
@@ -64,7 +64,7 @@ musicClarinettoIIMvtIV = \relative c'' {
 % Bars 51 to 55
 	
 	
-	\ni \mmrPos #4 R1 \no
+	\ni \mmrPos #-7 R1 \no
 	fis4\f r r2
 	a4 r r2
 % Bars 56 to 60
@@ -84,12 +84,12 @@ musicClarinettoIIMvtIV = \relative c'' {
 	R1*2
 	\mark \default
 	\ni \mmrPos #-4 R1
-	\mmrPos #-4 R
+	\mmrPos #-6 R
 % Bars 71 to 75
-	\mmrPos #-4 R \no
+	\mmrPos #-6 R \no
 	R1*4
 % Bars 76 to 80
-	\ni \mmrPos #4 R1
+	\ni \mmrPos #-6 R1
 	\mmrPos #-4 R
 	\mmrPos #-4 R
 	\mmrPos #-4 R
@@ -190,7 +190,7 @@ musicClarinettoIIMvtIV = \relative c'' {
 	R1*3
 	
 	
-	\ni \mmrPos #6 R1
+	\ni \mmrPos #-8 R1
 	\mmrPos #-4 R \no
 % Bars 166 to 170
 	c4\f-- \tuplet 3/2 4 {c8( bes! aes-.)} aes4-- \tuplet 3/2 4 {aes8( ees c)-.}
@@ -247,9 +247,9 @@ musicClarinettoIIMvtIV = \relative c'' {
 % Bars 211 to 215
 	
 	
-	\ni \mmrPos #-6 R1
-	\mmrPos #4 R
-	\mmrPos #4 R \no \mark \default
+	\ni \mmrPos #-7 R1
+	\mmrPos #-8 R
+	\mmrPos #-8 R \no \mark \default
 % Bars 216 to 220
 	r2 r4 r8. bes16\f
 	bes4-> g-> bes-> r
@@ -291,9 +291,9 @@ musicClarinettoIIMvtIV = \relative c'' {
 % Bars 251 to 255
 	
 	\mark \default
-	\ni \mmrPos #-4 R1
+	\ni \mmrPos #-6 R1
 	\mmrPos #-4 R \no
-	\tupletYOff #-3 \tuplet 3/2 2 {r4 c(\p\< ees \tupletYOff #-3 ges f ees\!}
+	\tuplet 3/2 2 {r4 c(\p\< ees ges f ees\!}
 % Bars 256 to 260
 	des\f) r r2
 	R1*9
@@ -301,14 +301,14 @@ musicClarinettoIIMvtIV = \relative c'' {
 	
 % Bars 266 to 270
 	\ni \mmrPos #-4 R1
-	\mmrPos #-6 R
+	\mmrPos #-7 R
 	\mmrPos #-4 R
-	\mmrPos #-6 R
+	\mmrPos #-7 R
 	\mmrPos #-6 R
 % Bars 271 to 275
-	\mmrPos #-6 R \no
+	\mmrPos #-7 R \no
 	R1
-	r2 d!4\f r
+	r2 d4\f r
 	R1
 	r2 e4\f r
 % Bars 276 to 280
@@ -359,9 +359,11 @@ musicClarinettoIIMvtIV = \relative c'' {
 	\ni \mmrPos #-4 R1
 	\mmrPos #-4 R
 % Bars 316 to 320
-	\mmrPos #-4 R
-	\mmrPos #-4 R \no
-	R1*5
+	\mmrPos #-6 R
+	\mmrPos #-6 R \no
+	\mmrLength #13 \mmrnDown R1*2
+	
+	R1*3
 % Bars 321 to 325
 	
 	
@@ -370,15 +372,18 @@ musicClarinettoIIMvtIV = \relative c'' {
 	\mmrPos #-4 R \no
 % Bars 326 to 330
 	f,4(\p ees d c)
-	d( f' e! ees)
-	d8( bes' a! g f g ees f
+	d( f' e! ees
+	d8) bes'( a! g! f g ees f
 	d4) bes-. r2
-	R1*7
+	R1*3
 % Bars 331 to 335
 	
+	
+	R1
+	\tempoXoffset #-2.5 R1*3
 % Bars 336 to 340
 	
-	\ni \mmrPos #6 R1 \no
+	\ni \mmrPos #-8 R1 \no
 	a,4.\f a8 a4-. d-.
 	cis r r2
 	e4.\f e8 e4-. a-.
@@ -410,19 +415,19 @@ musicClarinettoIIMvtIV = \relative c'' {
 	R1*3
 	
 	
-	\ni \mmrPos #-4 R1
-	\mmrPos #6 R \no \mark \default
+	\ni \mmrPos #-6 R1
+	\mmrPos #-9 R \no \mark \default
 % Bars 366 to 370
 	a,4\p r g r
-	a r a( \once \stemUp bes
-	a) r a( \once \stemUp bes
+	a r a( bes
+	a) r a( bes
 	a) r r2
 	R1*3
 % Bars 371 to 375
 	
 	
 	\ni \mmrPos #-4 R1 \no
-	g4(\p\< d' ees\> c\!
+	\hairpinShorten #'(0 . 1) g4(\p\< d' \hairpinShorten #'(-1 . 0) ees\> c\!
 	d) r r2
 % Bars 376 to 380
 	R1
@@ -460,11 +465,11 @@ musicClarinettoIIMvtIV = \relative c'' {
 	bes2.-> r4
 	c,4\fz f-. d\fz f-.
 	f\fz f-. e\fz c-.
-	a r f,2-\tweak X-offset #-1.8 \f(
+	a r f,2-\tweak X-offset #-2.3 \f(
 % Bars 411 to 415
 	fis1->)~
 	fis2 g4( f~
-	f2) g2(
+	f2) g2(->
 	f4) r r2
 	R1*2
 % Bars 416 to 420
@@ -495,7 +500,7 @@ musicClarinettoIIMvtIV = \relative c'' {
 	
 	
 	r2 r4 bes,,\f-. \mark \default \section
-	a-. r  r bes-.
+	\tempoXoffset #1 a-. r  r bes-.
 % Bars 441 to 445
 	a-. r r g-.
 	a-. r r bes-.

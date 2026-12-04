@@ -132,6 +132,7 @@ dimin = \markup {\italic dimin.}
 dimmarkup = \markup {\italic dim.}
 dimsempre = \markup {\italic {dim. sempre}}
 semprecresc = \markup {\italic {sempre cresc.}}
+sempre_cresc = \markup {\italic {\column { \lower #1.5 "sempre" "cresc."}}}
 
 
 %--------------------
@@ -615,3 +616,18 @@ noteHeadEsw = #(define-music-function
 
 revertNoteHeadEsw = \revert NoteHead.extra-spacing-width
 
+restEsw = #(define-music-function
+	(spacing)
+	(pair?)
+	#{
+		\once \override Rest.extra-spacing-width = #spacing
+	#}
+)
+
+optionalBracketPosition = #(define-music-function
+	(position)
+	(pair?)
+	#{
+		\once \override Staff.OptionalMaterialBracket.positions = #position
+	#}
+)

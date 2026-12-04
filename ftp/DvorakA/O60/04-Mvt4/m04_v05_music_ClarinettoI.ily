@@ -26,13 +26,13 @@ musicClarinettoIMvtIV = \relative c''' {
 	
 	
 	
-	\ni \mmrPos #4 R1 \no
+	\ni \mmrPos #-7 R1 \no
 % Bars 21 to 25
 	d,4.\f d8 d4-. fis-.
 	fis r r2
 	a4. a8\< a4-. des-.\!
 	c r r2
-	R1*3
+	\tempoXoffset #-1 R1*3
 % Bars 26 to 30
 	
 	
@@ -47,8 +47,8 @@ musicClarinettoIMvtIV = \relative c''' {
 	bes
 % Bars 36 to 40
 	g\!-^~
-	g2. g4-. \mark \default
-	f8_\ffgrandioso\noBeam c( e d c bes a g)
+	g2. g4-. \markXoffset #-0.2 \mark \default
+	f8\ff\noBeam c( e d c bes a g)
 	f( g a g f e d e)
 	c r a'( bes c d e d)
 % Bars 41 to 45
@@ -64,7 +64,7 @@ musicClarinettoIMvtIV = \relative c''' {
 % Bars 51 to 55
 	
 	
-	\ni \mmrPos #4 R1 \no
+	\ni \mmrPos #-8 R1 \no
 	a4\f r r2
 	c4 r r2
 % Bars 56 to 60
@@ -83,19 +83,19 @@ musicClarinettoIMvtIV = \relative c''' {
 	g\p r 
 	R1*2
 	\mark \default
-	g4->\p^\solo \tuplet 3/2 4 {g8( f e)} f4-> \tuplet 3/2 4 {f8( e d)}
+	g4->\p \tuplet 3/2 4 {g8( f e)} f4-> \tuplet 3/2 4 {f8( e d)}
 	c4-. g-. c2_\dimmarkup~
 % Bars 71 to 75
 	c4 g-. c2(~
 	c8 g\< c b c d e f)\!
-	g1~\mf\> 
-	g4\! r r2
+	g1~\mf-\alterBroken shorten-pair #'(()(0 . 1))\> 
+	g4 r\! r2
 	R1*3
 % Bars 76 to 80
 	
 	
-	\ni \mmrPos #-4 R1
-	\mmrPos #-6 R
+	\ni \mmrPos #-6 R1
+	\mmrPos #-7 R
 	\mmrPos #-4 R \no
 % Bars 81 to 85
 	f4\fp \tuplet 3/2 4 {f8( e d-.)} d4-> \tuplet 3/2 4 {d8( c b)-.} 
@@ -233,9 +233,9 @@ musicClarinettoIMvtIV = \relative c''' {
 % Bars 201 to 205
 	
 	
-	\ni \mmrPos #4 R1
+	\ni \mmrPos #-6 R1
 	\mmrPos #-4 R
-	\mmrPos #4 R \no
+	\mmrPos #-4 R \no
 % Bars 206 to 210
 	R1
 	bes4(\ff aes8 g) aes4( g8 f)
@@ -289,7 +289,7 @@ musicClarinettoIMvtIV = \relative c''' {
 % Bars 251 to 255
 	
 	\mark \default
-	\ni \mmrPos #-4 R1 \no
+	\ni \mmrPos #-6 R1 \no
 	\tuplet 3/2 2 {g,4(\p bes des f ees des)}
 	\tupletYOff #-2 \tuplet 3/2 2 {c(\< ees ges \tupletYOff #-2 bes aes ges\!}
 % Bars 256 to 260
@@ -302,7 +302,7 @@ musicClarinettoIMvtIV = \relative c''' {
 	\mmrPos #-4 R \no
 	R1*4
 % Bars 266 to 270
-	r4 r8^\solo f-.\f des-. c-. bes-. f-.
+	r4 r8 f-.\f des-. c-. bes-. f-.
 	a2-> bes->
 	r4 r8 f'-.\fz c-. bes-. aes-. f-.
 	g2-> aes->
@@ -346,11 +346,11 @@ musicClarinettoIMvtIV = \relative c''' {
 % Bars 301 to 305
 	c2 aes
 	aes1
-	g2-> f-> \mark \default
+	g2-> f-> \markXoffset #-0.2 \mark \default
 	e!1\ff\>~
 	e~
 % Bars 306 to 310
-	e4\p^\solo r8 g(\mp e d c g 
+	e4\p r8 g(\mp e d c g 
 	c4) r8 g'( e d c g
 	c4) r r2
 	R1*5
@@ -361,8 +361,8 @@ musicClarinettoIMvtIV = \relative c''' {
 	\ni \mmrPos #-4 R1
 	\mmrPos #-4 R
 % Bars 316 to 320
-	\mmrPos #-4 R
-	\mmrPos #-4 R
+	\mmrPos #-6 R
+	\mmrPos #-6 R
 	\mmrPos #-4 R
 	\mmrPos #-4 R
 	\mmrPos #-4 R \no
@@ -377,12 +377,16 @@ musicClarinettoIMvtIV = \relative c''' {
 	\shape #'((0 . 1)(0 . 1)(0 . 0)(0 . 0)) Slur bes( aes' g ges
 	f8) bes( a! g! f g ees f
 	d4) bes-. r2
-	R1*7
+	R1*3
 % Bars 331 to 335
+	
+	
+	R1
+	\mmrnDown \tempoXoffset #-1 R1*3
 	
 % Bars 336 to 340
 	
-	\ni \mmrPos #4 R1 \no
+	\ni \mmrPos #6 R1 \no
 	c,4.\f c8 c4-. e-.
 	e r r2
 	g4.\f g8 g4-. b-.
@@ -403,7 +407,7 @@ musicClarinettoIMvtIV = \relative c''' {
 	f4 r r2
 	r4 b(\< c d\!
 	g,) e( f g~
-	g) g( a bes!~
+	g) g( a bes~
 % Bars 356 to 360
 	bes) bes,( c d~
 	d) d( c bes 
@@ -414,8 +418,8 @@ musicClarinettoIMvtIV = \relative c''' {
 	R1*3
 	
 	
-	\ni \mmrPos #-4 R1
-	\mmrPos #6 R \no \mark \default
+	\ni \mmrPos #-6 R1
+	\mmrPos #8 R \no \mark \default
 % Bars 366 to 370
 	c,4\p r bes r
 	c r c( d
@@ -499,7 +503,7 @@ musicClarinettoIMvtIV = \relative c''' {
 	
 	
 	r2 r4 e,,\f-. \mark \default \section
-	f-. r  r d-.
+	\tempoXoffset #1 f-. r  r d-.
 % Bars 441 to 445
 	c-. r r bes-.
 	c-. r r d-.
@@ -520,7 +524,7 @@ musicClarinettoIMvtIV = \relative c''' {
 	
 	\ni \mmrPos #-6 R1
 	\mmrPos #-6 R
-	\mmrPos #4 R
+	\mmrPos #-7 R
 % Bars 461 to 465
 	\mmrPos #-6 R
 	\mmrPos #-6 R \no

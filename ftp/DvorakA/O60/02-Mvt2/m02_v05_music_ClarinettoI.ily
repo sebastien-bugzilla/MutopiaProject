@@ -12,8 +12,8 @@ musicClarinettoIMvtII = \relative c'' {
 	R2
 	r8 c(\p b e~
 	e4.\< fis8\!
-	g2\fp~\>
-	g8)\pp r e4(~
+	\hairpinShorten #'(-0.5 . -0.5) g2-\offset X-offset -0.5 \fp~\>
+	g8)-\offset X-offset #0.5 \pp r e4(~
 % Bars 6 to 10
 	e16 d b16. a32 gis4
 	a) r
@@ -28,7 +28,7 @@ musicClarinettoIMvtII = \relative c'' {
 	\mmrPos #4 R
 	\mmrPos #6 R \no
 	\once \voiceOne r8 e'\p\<-- e-- d--\!
-	e2-\tweak X-offset #0 _\fzdimD
+	e2-\fzdim
 	c4( b
 % Bars 21 to 25
 	c4.)\brack\pp r8
@@ -47,7 +47,7 @@ musicClarinettoIMvtII = \relative c'' {
 	g8 r r4
 	R2*2
 	\section \mark \default
-	r4 b,\pp--
+	\tempoXoffset #1 r4 b,\pp--
 % Bars 36 to 40
 	b-- b--
 	b-- b--
@@ -110,7 +110,7 @@ musicClarinettoIMvtII = \relative c'' {
 % Bars 86 to 90
 	\ni \mmrPos #-4 R2 \no
 	r16 g,(-\tweak X-offset #-2.5 \f c\< e g c e g~\!
-	g8\> f16 e g f e d)\! \mark \default
+	g8\> f16 e g f e d)\! \markXoffset #-0.2 \mark \default
 	g4.\pp r8
 	R2
 % Bars 91 to 95
@@ -171,7 +171,7 @@ musicClarinettoIMvtII = \relative c'' {
 	b!2)
 	a4 a8(--\< c!--)\!
 	e2\>
-	d4.(\pp e16 f! \markWhiteout \mark \default
+	d4.(\pp e16 f! \markWhiteout \markXoffset #-0.2 \mark \default
 	e4) r
 % Bars 141 to 145
 	R2
@@ -181,9 +181,9 @@ musicClarinettoIMvtII = \relative c'' {
 	d2\>(
 % Bars 146 to 150
 	c8)\p r r4
-	\ni \mmrPos #-4 R2
+	\ni \mmrPos #-6 R2
 	\mmrPos #-4 R
-	\mmrPos #6 R \no
+	\mmrPos #-8 R \no
 	e,16_\pcresc( g c e a c b a)
 % Bars 151 to 155
 	g2~\mf\>
@@ -192,7 +192,7 @@ musicClarinettoIMvtII = \relative c'' {
 	
 % Bars 156 to 160
 	\ni \mmrPos #-4 R2 \no
-	\once \voiceOne r8 cis,4->\p( b16 a
+	\once \voiceTwo r8 cis,4->\p( b16 a
 	e8) r r4
 	r8 c'!4\pp( b16 a
 	e8) r r4
@@ -204,8 +204,8 @@ musicClarinettoIMvtII = \relative c'' {
 	\ni \mmrPos #-4 R2
 % Bars 166 to 170
 	\mmrPos #-4 R
-	\mmrPos #-6 R
-	\mmrPos #-6 R \no \mark \default
+	\mmrPos #-7 \tweak extra-offset #'(-0.5 . 0) R
+	\mmrPos #-6 R \no \markXoffset #-0.2 \mark \default
 	r8 e'4(\p d16 c)
 	c8 r r4
 % Bars 171 to 175

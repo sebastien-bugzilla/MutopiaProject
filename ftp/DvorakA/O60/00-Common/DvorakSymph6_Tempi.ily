@@ -250,7 +250,7 @@ tempiPartMvtI = {
 	%%%%%%%%%%%%%%%%%%%%%%
 	% Mvt1 : bar 23
 	%%%%%%%%%%%%%%%%%%%%%%
-	\tag #'( flautoII oboeI oboeII clarinettoI clarinettoII fagottoI 
+	\tag #'( flautoII oboeI oboeII   fagottoI 
 		fagottoII cornoI cornoII cornoIII cornoIV trombeI trombeII trombonoI 
 		trombonoII trombonoIII tuba timpani violinoI violinoII viola violoncello
 		contrabasso) {
@@ -262,7 +262,7 @@ tempiPartMvtI = {
 			}
 		}
 	}
-	\tag #'(flautoI) {
+	\tag #'(flautoI clarinettoI clarinettoII) {
 		\tempo \markup {
 			\overlay {
 				\column { \lower #1.5 "Un poco più" "animato "}
@@ -290,13 +290,13 @@ tempiPartMvtI = {
 	%%%%%%%%%%%%%%%%%%%%%%
 	% Mvt1 : bar 49
 	%%%%%%%%%%%%%%%%%%%%%%
-	\tag #'(  oboeI oboeII clarinettoI clarinettoII fagottoI 
+	\tag #'(  oboeI oboeII   fagottoI 
 		fagottoII cornoI cornoII cornoIII cornoIV trombeI trombeII trombonoI 
 		trombonoII trombonoIII tuba timpani violinoI violinoII viola violoncello
 		contrabasso) {
 		\tempo "Tempo I. Grandioso"
 	}
-	\tag #'(flautoI flautoII) {
+	\tag #'(flautoI flautoII clarinettoI clarinettoII) {
 		\tempo "Tempo I.  Grandioso"
 	}
 	s2.*11
@@ -325,7 +325,7 @@ tempiPartMvtI = {
 	%%%%%%%%%%%%%%%%%%%%%%
 	% Mvt1 : bar 191
 	%%%%%%%%%%%%%%%%%%%%%%
-	\tag #'(flautoI flautoII oboeI  clarinettoI clarinettoII fagottoI 
+	\tag #'(flautoI flautoII oboeI clarinettoII clarinettoI  fagottoI 
 		fagottoII cornoI cornoII cornoIII cornoIV trombeI trombeII trombonoI 
 		trombonoII trombonoIII tuba timpani violinoI violinoII viola violoncello
 		contrabasso) {
@@ -383,11 +383,18 @@ tempiPartMvtI = {
 	%%%%%%%%%%%%%%%%%%%%%%
 	% Mvt1 : bar 427
 	%%%%%%%%%%%%%%%%%%%%%%
-	\tag #'(flautoI flautoII oboeI oboeII clarinettoI clarinettoII fagottoI 
+	\tag #'(flautoI flautoII oboeI oboeII   fagottoI 
 		fagottoII cornoI cornoII cornoIII cornoIV trombeI trombeII trombonoI 
 		trombonoII trombonoIII tuba timpani violinoI violinoII viola violoncello
 		contrabasso) {
 		\tempo "Poco tranquillo"
+	}
+	\tag #'(clarinettoI clarinettoII) {
+		\tempo \markup {
+			\center-column {
+				\lower #1.5 "Poco" "tranquillo"
+			}
+		}
 	}
 	s2.*47
 	%%%%%%%%%%%%%%%%%%%%%%
@@ -462,7 +469,7 @@ tempiPartMvtII = {
 	%%%%%%%%%%%%%%%%%%%%%%
 	% Mvt2 : bar 29
 	%%%%%%%%%%%%%%%%%%%%%%
-	\tag #'(  oboeI oboeII clarinettoI clarinettoII fagottoI 
+	\tag #'(  oboeI oboeII clarinettoI  fagottoI 
 		fagottoII cornoI cornoII cornoIII cornoIV trombeI trombeII trombonoI 
 		trombonoII trombonoIII tuba timpani violinoI violinoII viola violoncello
 		contrabasso) {
@@ -474,7 +481,7 @@ tempiPartMvtII = {
 			}
 		}
 	}
-	\tag #'(flautoI flautoII) {
+	\tag #'(flautoI flautoII clarinettoII) {
 		\tempo \markup {
 			\overlay {
 				\column {\lower #1 "Poco più" "animato " }
@@ -729,7 +736,7 @@ tempiPartMvtIII = {
 	%%%%%%%%%%%%%%%%%%%%%%
 	% Mvt3 : bar 429
 	%%%%%%%%%%%%%%%%%%%%%%
-	\tag #'(  oboeI oboeII clarinettoI clarinettoII fagottoI 
+	\tag #'(  oboeI oboeII   fagottoI 
 		fagottoII cornoI cornoII cornoIII cornoIV trombeI trombeII trombonoI 
 		trombonoII trombonoIII tuba timpani violinoI violinoII viola violoncello
 		contrabasso) {
@@ -737,7 +744,7 @@ tempiPartMvtIII = {
 			\normal-weight \italic "poco a poco accelerando"
 		}
 	}
-	\tag #'(flautoI flautoII) {
+	\tag #'(flautoI flautoII clarinettoI clarinettoII) {
 		\tempo \markup {
 			\normal-weight \italic \column { \lower #1.5 "poco a poco" "accelerando"}
 		}
@@ -763,7 +770,15 @@ tempiPartMvtIV = {
 	%%%%%%%%%%%%%%%%%%%%%%
 	% Mvt4 : bar 13.5 (rounded to 13)
 	%%%%%%%%%%%%%%%%%%%%%%
-	\tag #'(flautoI oboeI oboeII) {
+	\tag #'(     fagottoI 
+		fagottoII cornoI cornoII cornoIII cornoIV trombeI trombeII trombonoI 
+		trombonoII trombonoIII tuba timpani violinoI violinoII viola violoncello
+		contrabasso) {
+		\tempo \markup {
+			\normal-weight \italic \with-color "red" "accelerando poco a poco"
+		}
+	}
+	\tag #'(flautoI oboeI oboeII clarinettoI clarinettoII) {
 		\tempo \markup {
 			\normal-weight \italic "accelerando poco a poco"
 		}
@@ -771,14 +786,6 @@ tempiPartMvtIV = {
 	\tag #'(flautoII ) {
 		\tempo \markup {
 			\normal-weight \italic \column {\lower #1.5 "accelerando" "poco a poco"}
-		}
-	}
-	\tag #'(   clarinettoI clarinettoII fagottoI 
-		fagottoII cornoI cornoII cornoIII cornoIV trombeI trombeII trombonoI 
-		trombonoII trombonoIII tuba timpani violinoI violinoII viola violoncello
-		contrabasso) {
-		\tempo \markup {
-			\normal-weight \italic \with-color "red" "accelerando poco a poco"
 		}
 	}
 	s1*12
@@ -813,7 +820,7 @@ tempiPartMvtIV = {
 	%%%%%%%%%%%%%%%%%%%%%%
 	% Mvt4 : bar 53
 	%%%%%%%%%%%%%%%%%%%%%%
-	\tag #'(flautoI flautoII oboeI oboeII clarinettoI clarinettoII fagottoI 
+	\tag #'(flautoI flautoII oboeI oboeII clarinettoI  fagottoI 
 		fagottoII cornoI cornoII cornoIII cornoIV trombeI trombeII trombonoI 
 		trombonoII trombonoIII tuba timpani violinoI violinoII viola violoncello
 		contrabasso) {
@@ -874,7 +881,7 @@ tempiPartMvtIV = {
 	%%%%%%%%%%%%%%%%%%%%%%
 	% Mvt4 : bar 318
 	%%%%%%%%%%%%%%%%%%%%%%
-	\tag #'(   oboeII clarinettoI clarinettoII fagottoI 
+	\tag #'(   oboeII clarinettoI  fagottoI 
 		fagottoII cornoI cornoII cornoIII cornoIV trombeI trombeII trombonoI 
 		trombonoII trombonoIII tuba timpani violinoI violinoII viola violoncello
 		contrabasso) {
@@ -886,7 +893,7 @@ tempiPartMvtIV = {
 			}
 		}
 	}
-	\tag #'(flautoI flautoII oboeI) {
+	\tag #'(flautoI flautoII oboeI clarinettoII) {
 		\tempo \markup {
 			\center-column {
 				\lower #1.5 \line { \normal-weight \italic "tranquillo" }
@@ -901,7 +908,7 @@ tempiPartMvtIV = {
 	%%%%%%%%%%%%%%%%%%%%%%
 	% Mvt4 : bar 334
 	%%%%%%%%%%%%%%%%%%%%%%
-	\tag #'(  oboeI oboeII clarinettoI clarinettoII fagottoI 
+	\tag #'(  oboeI oboeII  clarinettoII fagottoI 
 		fagottoII cornoI cornoII cornoIII cornoIV trombeI trombeII trombonoI 
 		trombonoII trombonoIII tuba timpani violinoI violinoII viola violoncello
 		contrabasso) {
@@ -909,7 +916,7 @@ tempiPartMvtIV = {
 			\normal-weight \italic "accelerando poco a poco"
 		}
 	}
-	\tag #'(flautoI flautoII ) {
+	\tag #'(flautoI flautoII clarinettoI) {
 		\tempo \markup {
 			\normal-weight \italic \column {
 				\lower #1.5 "accelerando" "poco a poco"

@@ -469,7 +469,7 @@ musicClarinettoIMvtI = \relative c'' {
 	r4  f4.\f\<( f'8)\!
 	\partCombineApart f2.->~
 % Bars 401 to 405
-	f4 \partCombineAutomatic r r
+	f4-. \partCombineAutomatic r r
 	\shape #'( ((0.5 . -0.3)(0 . -0.5)(0 . -0.5)(0 . 0)) () ) Slur ges2( aes8 ges
 	f4) r r
 	des2(-\tweak X-offset 0.3 \fz c8 bes
@@ -585,7 +585,7 @@ musicClarinettoIMvtI = \relative c'' {
 	g g g
 	\dynEO #'(0 . 1) a4.\ff-^ g-^
 	f-^ f-^~
-	f4-. e-. a-.
+	f4 e-. a-.
 % Bars 506 to 510
 	d,-. g-. c,-.
 	aes'4. r8 r4

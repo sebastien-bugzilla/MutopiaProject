@@ -229,7 +229,7 @@ formatConductorMvtI = {
 	s2.*7 \pageBreak
 	\overrideProperty Score.NonMusicalPaperColumn.line-break-system-details #'(
 		(Y-offset . 8.25)
-		(alignment-distances . (9 10.5 10.5 13 10 9 13 13 9.5 10.5 10 10)))
+		(alignment-distances . (9 10.5 11.5 13 10 9 13 13 9.5 10.5 10 10)))
 	s2.*7 \pageBreak
 	\overrideProperty Score.NonMusicalPaperColumn.line-break-system-details #'(
 		(Y-offset . 7.95)

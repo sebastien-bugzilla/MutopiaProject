@@ -223,7 +223,7 @@ musicOboeIMvtIII = \relative c''' {
 		g(\<
 % Bars 181 to 185
 		fis)\!
-		bes\f\>~
+		bes\fz\>~
 		bes~
 		bes~
 		bes2\! r4

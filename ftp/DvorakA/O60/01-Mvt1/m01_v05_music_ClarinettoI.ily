@@ -9,7 +9,7 @@ musicClarinettoIMvtI = \relative c'' {
 	\key f \major
 	\transposition a
 % Bars 1 to 5
-	R2.
+	\mmrnDown R2.
 	r4 r c\p
 	\repeat volta 2 {
 		c2 r4
@@ -32,22 +32,22 @@ musicClarinettoIMvtI = \relative c'' {
 		\mmrPos #-4 R
 		\mmrPos #-4 R
 		\mmrPos #-4 R
-		\mmrPos #-4 R \no
+		\mmrPos #-6 R \no
 % Bars 21 to 25
 		r4 f(\p\> e
 		d e d\!
 		cis8\pp) r r4 r
-		R2.*5
+		R2.*3
 	
 % Bars 26 to 30
 		
+		R2.*2
 		
-		
-		\ni \mmrPos #-6 R2.
-		\mmrPos #6 R
+		\ni \mmrPos #-8 R2.
+		\mmrPos #-8 R
 % Bars 31 to 35
 		\mmrPos #-6 R
-		\mmrPos #6 R \no
+		\mmrPos #-6 R \no
 		aes8\f\<-. bes-. ces-. ces-. bes-. aes-.\!
 		c!4-.\f aes-. d\fz-.
 		aes-. ees'-.\fz aes,-.
@@ -55,10 +55,10 @@ musicClarinettoIMvtI = \relative c'' {
 		f'\fz-. f-. g-.\fz
 		aes,8-. bes-. ces-. ces-. bes-. aes-. 
 		c!\fz r aes4-. d-.\fz
-		aes-. ees'-.\fz aes,-.
-		f'-.\fz f-. g-.\fz
+		aes-. \dynEO #'(0 . -7.8) ees'-.^\fz aes,-.
+		\dynEO #'(0 . -8.1) f'-.^\fz f-. \dynEO #'(0 . -8.5) g-.^\fz
 % Bars 41 to 45
-		bes,-. g'-.\fz bes,-.
+		bes,-. \dynEO #'(0 . -8.5) g'-.^\fz bes,-.
 		g'-.\fz bes,-. g'-.\fz
 		g2\ff g4~
 		g g2
@@ -67,7 +67,7 @@ musicClarinettoIMvtI = \relative c'' {
 		g g2->\<~
 		g2.~
 		g\! \mark \default
-		a4-\tweak X-offset #-1 _\ffgrandiosoD r r
+		\tempoEO #'(1 . -1) a4\ff r r
 		a2-^ r4
 % Bars 51 to 55
 		r r c,-.
@@ -122,10 +122,10 @@ musicClarinettoIMvtI = \relative c'' {
 	
 		\ni \mmrPos #-4 R2.
 		\mmrPos #-4 R \no
-		g'2(-^\f f8 ees)
+		\marcatoUpperSlur g'2(-^\f f8 ees)
 % Bars 96 to 100
 		d4 r r
-		bes'2(-^ a8 g)
+		\marcatoUpperSlur bes'2(-^ a8 g)
 		f4 r r
 		bes2\fz( a8 g)
 		f4 r8 c-. d-. e-.
@@ -150,11 +150,15 @@ musicClarinettoIMvtI = \relative c'' {
 % Bars 116 to 120
 		cis( d e 
 		d) r r
-		R2.*8
+		R2.*2
 	
-	
+		\mmrLength #13 \tempoXoffset #-1.5 R2.*3
 % Bars 121 to 125
-	
+		
+		
+		R2.*3
+		
+		
 % Bars 126 to 130
 		\ni \mmrPos #-4 R2.
 		\mmrPos #-4 R \no
@@ -193,8 +197,8 @@ musicClarinettoIMvtI = \relative c'' {
 		a4-.\f c8( a) bes-. c-.
 % Bars 156 to 160
 		bes2.\fz
-		c2\fz ees8[( c)
-		d-. ees-.] d2
+		c2\fz ees8( c)
+		d-. ees-. d2
 		f8(_\crescmarkup d) e!-. f-. g([ e])
 		f-.[ g-.] f( e f e)
 % Bars 161 to 165
@@ -239,7 +243,7 @@ musicClarinettoIMvtI = \relative c'' {
 % Bars 191 to 195
 		}
 		{
-			r4 r a(\mp^\solo
+			\restEsw #'(-2 . 0) r4 r a(\mp
 			d8) r d r r4
 			R2.*2
 	
@@ -268,7 +272,7 @@ musicClarinettoIMvtI = \relative c'' {
 	
 	
 	
-	c'2(_\mfp^\solo bes8 aes)
+	c'2(_\mfp bes8 aes)
 	aes2(\> g8 f)\!
 % Bars 216 to 220
 	f2\p( g8 aes)
@@ -351,7 +355,7 @@ musicClarinettoIMvtI = \relative c'' {
 	R2.
 	d4\f r8 b-. c-. d-.
 % Bars 286 to 290
-	g,2-> f'!4-.
+	g,2-> f'4-.
 	e r r
 	e-> f-> g->
 	a-> r r
@@ -420,7 +424,7 @@ musicClarinettoIMvtI = \relative c'' {
 % Bars 346 to 350
 	ees2(\f d4
 	c_\dimmarkup d c)
-	bes(-\offset X-offset 0.5 \p\> a' g
+	\shape #'((0 . -0.5)(0 . 0.5)(0 . 0)(0 . -0.8)) Slur bes(-\offset X-offset 0.5 \p\> a' g
 	f g f\!
 	e8)\pp r r4 r
 % Bars 351 to 355
@@ -439,7 +443,7 @@ musicClarinettoIMvtI = \relative c'' {
 	c!4\fz-. aes-. d-.\fz
 	aes-. ees'\fz-. aes,-.
 	f'-.\fz bes,-. g'-.\fz
-	aes,8-. bes-. ces-. ces-. bes-. aes-. 
+	aes,8-.-> bes-. ces-. ces-. bes-. aes-. 
 	c!4\fz-. aes-. d-.\fz
 % Bars 366 to 370
 	aes-. ees'-.\fz aes,-.
@@ -471,7 +475,7 @@ musicClarinettoIMvtI = \relative c'' {
 	r c r
 	r des r
 	r des r
-	e!\f r r
+	e\f r r
 	e r r 
 % Bars 396 to 400
 	des8\<-. c-. bes-. aes-. g-. c-.\!
@@ -480,7 +484,7 @@ musicClarinettoIMvtI = \relative c'' {
 	r4 \hairpinShorten #'(-0.5 . -0.5) f4.\f\<( f'8)\!
 	f2.->~
 % Bars 401 to 405
-	f4 r r
+	f4-. r r
 	ges2(\fz aes8 ges
 	f4) r r
 	des2(\fz c8 bes
@@ -504,9 +508,13 @@ musicClarinettoIMvtI = \relative c'' {
 	aes4. g8 f4
 	e! f g)
 	f r r
-	R2.*8
+	R2.*2
 % Bars 426 to 430
 	
+	\mmrLength #13 \tempoXoffset #-2 \mmrnDown R2.*3
+	
+	
+	R2.*3
 % Bars 431 to 435
 	
 	
@@ -596,7 +604,7 @@ musicClarinettoIMvtI = \relative c'' {
 	g g g
 	a4.\ff-^ g-^
 	f-^ f-^~
-	f4-. e-. a-.
+	f4 e-. a-.
 % Bars 506 to 510
 	d,-. g-. c,-.
 	aes'4. r8 r4
@@ -631,7 +639,7 @@ musicClarinettoIMvtI = \relative c'' {
 	a2 r4
 	c2\fz bes8( a)
 % Bars 536 to 540
-	c2\ff bes8( a)
+	\dynEO #'(0 . 2) c2\ff bes8( a)
 	c2 bes8( a)
 	c2(\> bes8 a)
 	a2\! r4
@@ -643,7 +651,7 @@ musicClarinettoIMvtI = \relative c'' {
 	
 	
 % Bars 546 to 550
-	R2.*5
+	\tempoXoffset #-3 R2.*5
 	
 	
 	

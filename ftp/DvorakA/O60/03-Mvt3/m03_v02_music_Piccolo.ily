@@ -125,7 +125,7 @@ musicPiccoloMvtIII = \relative c''' {
 	
 % Bars 181 to 185
 		\ni \mmrPos #-4 R2. \no
-		d,2.\f\>~
+		d,2.\fz\>~
 		d~
 		d~
 		d2\! r4

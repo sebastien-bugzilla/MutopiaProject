@@ -233,7 +233,7 @@ musicClarinettoIIMvtIII = \relative c'' {
 		bes4-.\< c-. d-.\!
 % Bars 181 to 185
 		c2.
-		bes\f~
+		bes\fz~
 		bes~\>
 		bes~
 		bes2\! r4
