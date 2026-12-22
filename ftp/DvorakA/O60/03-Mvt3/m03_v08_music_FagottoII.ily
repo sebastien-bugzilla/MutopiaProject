@@ -10,7 +10,7 @@ musicFagottoIIMvtIII = \relative c, {
 %	\transposition a
 % Bars 1 to 5
 	\repeat volta 2 {
-		R2.*4
+		\mmrnDown R2.*4
 	
 	
 	
@@ -105,7 +105,7 @@ musicFagottoIIMvtIII = \relative c, {
 		g'2.\p~
 % Bars 81 to 85
 		g
-		f~->
+		f~
 		f4 bes,2->
 		R2.*2
 	
@@ -138,7 +138,7 @@ musicFagottoIIMvtIII = \relative c, {
 		c r c\!
 		R2.*2
 	
-		d,,4(_\mf ees)_\crescmarkup ees(
+		d,,4(-\mfcresc ees) ees(
 % Bars 111 to 115
 		e!) e( f)
 		fis( g) g(
@@ -148,19 +148,19 @@ musicFagottoIIMvtIII = \relative c, {
 % Bars 116 to 120
 		aes-. aes-. aes-.
 		aes-. aes-. aes-.\!
-		\startMeasureCountAt #1 a!-. a-._\semprecresc a-.
+		a!-. a-._\semprecresc a-.
 		a a a
 		a a a
 % Bars 121 to 125
 		a a a
-		a a a \stopMeasureCount
+		a a a
 		aes-. aes-. aes-.
 		des2->\ff des4~->
 		des des2->
 % Bars 126 to 130
 		a!2-> a4->~
 		a a2->
-		d!2_\ffgrandioso d,4~
+		d2\ff d,4~
 		d d2
 		d2 d4~
 % Bars 131 to 135
@@ -179,7 +179,7 @@ musicFagottoIIMvtIII = \relative c, {
 		ees2 d4-.
 		cis-. a-. cis-.
 		d-. f-. d-.
-		a-. g(-> f8 e)
+		a-. g(^> f8 e)
 		d4-. d-. d-.
 % Bars 146 to 150
 	}
@@ -188,25 +188,25 @@ musicFagottoIIMvtIII = \relative c, {
 			d r r
 		}
 		{
-			\startMeasureCountAt #2 d2.\f\>
+			<< d2.-\offset X-offset -2 \f {s4 \hairpinShorten #'(-1.5 . 0) s2\>}>>
 		}
 	}
-	d
+	d2.
 	d\!
 	d\p
 % Bars 151 to 155
 	d_\dimmarkup
 	d
-	d \attaccatrio \stopMeasureCount \bar ".|:-||" \key d \major \break
+	d \bar ".|:-||" \key d \major \break
 	\repeat volta 2 {
-		\time 3/4 \trioPart R2.*6
+		\time 3/4 \trioPart \mmrLength #22 \mmrnDown R2.*6
 	
 % Bars 156 to 160
 	
 	
 	
 	
-		R2.*4
+		\mmrLength #12 \mmrnDown R2.*4
 % Bars 161 to 165
 	
 	
@@ -218,7 +218,7 @@ musicFagottoIIMvtIII = \relative c, {
 	
 	
 	
-		\ni \mmrPos #6 R2.
+		\ni \mmrPos #7 R2.
 % Bars 171 to 175
 		\mmrPos #-4 R
 		\mmrPos #-4 R
@@ -307,7 +307,7 @@ musicFagottoIIMvtIII = \relative c, {
 % Bars 256 to 260
 	
 % Bars 261 to 265
-	\ni \mmrPos #-4 R2.
+	\ni \mmrPos #-6 R2.
 	\mmrPos #-4 R
 	\mmrPos #-4 R
 	\mmrPos #-4 R
@@ -327,7 +327,7 @@ musicFagottoIIMvtIII = \relative c, {
 	\mmrPos #-4 R
 	\mmrPos #-4 R \no
 % Bars 281 to 285
-	\startMeasureCountAt #1 d,4--\pp d-- d--
+	d,4--\pp d-- d--
 	d-- d-- d--\<
 	d-- d-- d-- 
 	d-- d-- d--\!
@@ -335,7 +335,7 @@ musicFagottoIIMvtIII = \relative c, {
 % Bars 286 to 290
 	d-- d-- d--
 	d-- d-- d--
-	d-- d-- d-- \stopMeasureCount \section \key d \minor
+	d-- d-- d-- \section \key d \minor
 	d,2\f-> d4->~
 	d d2->
 % Bars 291 to 295
@@ -379,7 +379,7 @@ musicFagottoIIMvtIII = \relative c, {
 	a-. e8(\< dis e fis\!
 	g fis\> a g fis e)\!
 	d8(\< e f! g a bes!
-	b4) cis-.\! d-.
+	b4) cis-.\! d!-.
 % Bars 326 to 330
 	a-.\ff a,-. bes!-.
 	c-. f-. f,-.
@@ -425,7 +425,7 @@ musicFagottoIIMvtIII = \relative c, {
 	g'2.\p~
 	g
 % Bars 366 to 370
-	f~->
+	f~
 	f4 bes,2->
 	R2.*2
 	
@@ -480,7 +480,7 @@ musicFagottoIIMvtIII = \relative c, {
 	a!2-> a4~->
 % Bars 411 to 415
 	a a2->
-	d!2_\ffgrandioso d,4~
+	d!2\ff d,4~
 	d d2
 	d d4~
 	d d2

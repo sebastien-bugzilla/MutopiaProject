@@ -166,42 +166,42 @@ nameClarinettoIIMvtIV = {
 %#                   V O I C E   N A M E   :   F A G O T T E                   #
 %###############################################################################
 nameFagottoIMvtI = {
-	\set Staff.instrumentName = "Fagott I"
+	\set Staff.instrumentName = "Fagotto I"
 	\set Staff.shortInstrumentName = ""
 	\set Staff.midiInstrument = #"bassoon"
 }
 nameFagottoIMvtII = {
-	\set Staff.instrumentName = "Fagott I"
+	\set Staff.instrumentName = "Fagotto I"
 	\set Staff.shortInstrumentName = ""
 	\set Staff.midiInstrument = #"bassoon"
 }
 nameFagottoIMvtIII = {
-	\set Staff.instrumentName = "Fagott I"
+	\set Staff.instrumentName = "Fagotto I"
 	\set Staff.shortInstrumentName = ""
 	\set Staff.midiInstrument = #"bassoon"
 }
 nameFagottoIMvtIV = {
-	\set Staff.instrumentName = "Fagott I"
+	\set Staff.instrumentName = "Fagotto I"
 	\set Staff.shortInstrumentName = ""
 	\set Staff.midiInstrument = #"bassoon"
 }
 nameFagottoIIMvtI = {
-	\set Staff.instrumentName = "Fagott II"
+	\set Staff.instrumentName = "Fagotto II"
 	\set Staff.shortInstrumentName = ""
 	\set Staff.midiInstrument = #"bassoon"
 }
 nameFagottoIIMvtII = {
-	\set Staff.instrumentName = "Fagott II"
+	\set Staff.instrumentName = "Fagotto II"
 	\set Staff.shortInstrumentName = ""
 	\set Staff.midiInstrument = #"bassoon"
 }
 nameFagottoIIMvtIII = {
-	\set Staff.instrumentName = "Fagott II"
+	\set Staff.instrumentName = "Fagotto II"
 	\set Staff.shortInstrumentName = ""
 	\set Staff.midiInstrument = #"bassoon"
 }
 nameFagottoIIMvtIV = {
-	\set Staff.instrumentName = "Fagott II"
+	\set Staff.instrumentName = "Fagotto II"
 	\set Staff.shortInstrumentName = ""
 	\set Staff.midiInstrument = #"bassoon"
 }

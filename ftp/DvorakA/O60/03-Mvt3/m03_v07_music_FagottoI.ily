@@ -10,7 +10,7 @@ musicFagottoIMvtIII = \relative c {
 %	\transposition a
 % Bars 1 to 5
 	\repeat volta 2 {
-		R2.*4
+		\mmrnDown R2.*4
 	
 	
 	
@@ -90,7 +90,7 @@ musicFagottoIMvtIII = \relative c {
 		d2\p\< d4~
 		d f2\!
 % Bars 66 to 70
-		a4-.\f\> a,-. bes-.
+		a4-.-\tweak extra-offset #'(0 . -10.5) ^\f -\tweak extra-offset #'(0 . -10.5) ^\> a,-. bes-.
 		c-. c,-. f-.\!
 		R2.*4
 	
@@ -152,19 +152,19 @@ musicFagottoIMvtIII = \relative c {
 % Bars 116 to 120
 		aes-. aes-. aes-.
 		aes-. aes-. aes-.\!
-		\startMeasureCount a!-. a-._\semprecresc a-.
+		a!-. a-._\semprecresc a-.
 		a-. a-. a-.
 		a-. a-. a-.
 % Bars 121 to 125
 		a-. a-. a-.
-		a-. a-. a-. \stopMeasureCount
+		a-. a-. a-.
 		aes-. aes-. aes-.
 		c(\ff des) c( 
 		des) c( des)
 % Bars 126 to 130
 		c( des) c(
 		des) c( cis)
-		d2-\offset X-offset -0.5 _\ffgrandioso d,4~
+		d2\ff d,4~
 		d d2
 		d2 d4~
 % Bars 131 to 135
@@ -192,7 +192,7 @@ musicFagottoIMvtIII = \relative c {
 			d r r
 		}
 		{
-			\startMeasureCountAt #2 d2.\f\>
+			d2.\f\>
 		}
 	}
 	d
@@ -201,33 +201,33 @@ musicFagottoIMvtIII = \relative c {
 % Bars 151 to 155
 	d_\dimmarkup
 	d
-	d \attaccatrioDown \stopMeasureCount \bar ".|:-||" \key d \major \break
+	d \bar ".|:-||" \key d \major \break
 	\repeat volta 2 {
-		\time 3/4 \trioPart d'\fp
-		R2.*5
+		\time 3/4 \trioPart \tempoOSP #1500 d'\fp
+		\mmrLength #14 R2.*5
 % Bars 156 to 160
 	
 	
 	
 	
-		\ni \mmrPos #-6 R2.
+		\ni \mmrPos #-7 R2.
 % Bars 161 to 165
 		\mmrPos #-4 R
 		\mmrPos #-4 R
 		\mmrPos #-4 R \no
-		R2.*6
+		\mmrLength #12 R2.*6
 	
 % Bars 166 to 170
 	
 	
 	
 	
-		\ni \mmrPos #-6 R2.
+		\ni \mmrPos #-6 \tweak extra-offset #'(0.5 . -0.5) R2.
 % Bars 171 to 175
 		\mmrPos #-4 R
 		\mmrPos #-4 R
 		\mmrPos #-4 R \no
-		R2.*8
+		\tempoXoffset #-2 R2.*8
 	
 % Bars 176 to 180
 	
@@ -265,14 +265,14 @@ musicFagottoIMvtIII = \relative c {
 % Bars 206 to 210
 	
 	
-	\ni \mmrPos #4 R2.
-	\mmrPos #6 R
+	\ni \mmrPos #-7 R2.
+	\mmrPos #-7 R
 	\mmrPos #-4 R
 % Bars 211 to 215
 	\mmrPos #-4 R
 	\mmrPos #-4 R
 	\mmrPos #-4 R \no
-	d'2(\p^\solo a4
+	d'2(\p a4
 	e2 fis4
 % Bars 216 to 220
 	g a b
@@ -326,7 +326,7 @@ musicFagottoIMvtIII = \relative c {
 	g'2(_\pdim a4
 	b cis! d)
 	a2.
-	fis4(\p a d
+	\shape #'((0 . -1)(0 . 0.5)(0 . 0.5)(0 . -1)) Slur fis4(\p a d
 	c2.
 % Bars 271 to 275
 	b4_\dimsempre a g
@@ -498,7 +498,7 @@ musicFagottoIMvtIII = \relative c {
 	c( des) c(
 % Bars 411 to 415
 	des) c( cis)
-	d2_\ffgrandioso d,4~
+	d!2\ff d,4~
 	d d2
 	d d4~
 	d d2

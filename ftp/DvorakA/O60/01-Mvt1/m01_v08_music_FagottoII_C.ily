@@ -70,7 +70,7 @@ musicFagottoIIMvtI = \relative c {
 		d,4\ff r r
 		r r a-.
 % Bars 51 to 55
-		fis2 r4
+		fis2-^ r4
 		r r a-.
 		fis-. fis-. r
 		r d-. r

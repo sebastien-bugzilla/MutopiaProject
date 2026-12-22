@@ -19,11 +19,11 @@ musicFagottoIMvtII = \relative c' {
 	
 	
 	
-	\ni \mmrPos #4 R2
+	\ni \mmrPos #-7 R2
 % Bars 11 to 15
-	\mmrPos #4 R
-	\mmrPos #4 R \no
-	\dynEO #'(0 . 1) c'2\p^\solo
+	\mmrPos #-6 R
+	\mmrPos #-6 R \no
+	\dynEO #'(0 . 1) c'2\p
 	bes4(~ bes16 g a c)
 	f,4 e
 % Bars 16 to 20
@@ -41,15 +41,15 @@ musicFagottoIMvtII = \relative c' {
 % Bars 26 to 30
 	\mmrPos #-4 R
 	\mmrPos #-4 R \no
-	\once \voiceOne r4 g\fz(
+	\once \voiceTwo r4 g\fz(
 	f8) r ees4(->
 	d8) r ees4(_\brackM\crescmarkup
 % Bars 31 to 35
 	d8) r ees4(
 	d8) r r4
 	R2*2
-	\section \mark \default
-	r4 fis,--\pp
+	\section \mark \default \clef bass
+	\tempoXoffset #1.2 r4 fis,--\pp
 % Bars 36 to 40
 	fis-- fis--
 	fis-- fis--
@@ -108,7 +108,7 @@ musicFagottoIMvtII = \relative c' {
 % Bars 86 to 90
 	g\p\< e' e e\!
 	f2\fz(~
-	f4.\> ees!8) \mark \default
+	f4.\> ees!8)\! \mark \default
 	d4.\pp r8
 	R2
 % Bars 91 to 95
@@ -179,7 +179,7 @@ musicFagottoIMvtII = \relative c' {
 	bes4(~ bes16 c g a)
 	f4 e\mf
 % Bars 151 to 155
-	f16 \shape #'((0 . 0)(0 . 0.8)(0 . 0.8)(0 . -0.8)) Slur bes,( d\< f bes d f d)\!
+	f16 \shape #'((0 . -1)(0 . 0.5)(0 . 0.5)(0 . -0.8)) Slur bes,( d\< f bes d f d)\!
 	c(_\dimmarkup a f c f,8) fis(
 	g)\noBeam fis'(\pp\< g e)\!
 	f!2\fz(~
@@ -197,9 +197,9 @@ musicFagottoIMvtII = \relative c' {
 	ees\pp f~
 	f8 r r4
 % Bars 166 to 170
-	R2*3
+	R2*2
 	
-	\mark \default
+	\mmrLength #11 R2 \mark \default
 	bes,2\p~
 	bes8 bes4\<( a16 g\!
 % Bars 171 to 175

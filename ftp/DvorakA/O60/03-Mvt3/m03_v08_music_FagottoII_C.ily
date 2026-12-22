@@ -388,7 +388,7 @@ musicFagottoIIMvtIII = \relative c, {
 	g
 % Bars 366 to 370
 	f~
-	f4 bes,2
+	f4 bes,2->
 	R2.*2
 	
 	f'2-\tweak X-offset 0.5 \p f4~

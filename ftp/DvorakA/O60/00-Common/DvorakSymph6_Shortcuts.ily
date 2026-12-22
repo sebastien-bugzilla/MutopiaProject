@@ -96,12 +96,26 @@ ppocoa-pococresc = \markup {
 		\line {\italic "poco cresc."}
 	}
 }
+ppocoa-pococrescII = \markup {
+	\overlay {
+		\hspace #-0.08 \dynamic p 
+		\translate #'(2 . 2) \column {
+			\lower #1.5 
+			\line { \italic "poco a"}
+			\line {\italic "poco cresc."}
+		}
+	}
+}
 
 %--------------------
 % dynamics pp
 %--------------------
 ppdolce = \markup {\hspace #-0.82 \dynamic pp \italic dolce}
-ppespr = \markup {\hspace #-0.82 \dynamic pp \musicglyph "scripts.espr"}
+ppespr = \markup {
+	\hspace #-0.82 \general-align #Y #CENTER {
+		\dynamic pp \musicglyph "scripts.espr"
+	}
+}
 pplegg = \markup {\hspace #-0.82 \dynamic pp \italic legg.}
 ppleggiero = \markup {\hspace #-0.82 \dynamic pp \italic leggiero}
 ppsempre = \markup {\hspace #-0.82 \dynamic pp \italic sempre}
@@ -126,6 +140,11 @@ semprepp = \markup {\italic sempre \dynamic pp}
 %--------------------
 rinforz = \markup {\italic rinforz.}
 pocoapococrescendo = \markup {\italic {poco a poco crescendo}}
+pocoapoco-crescendo = \markup {
+	\italic { \column {
+		\lower #1.5 "poco a poco" "crescendo"}
+	}
+}
 pocoapococresc = \markup {\italic {poco a poco cresc.}}
 crescmarkup = \markup {\italic cresc.}
 dimin = \markup {\italic dimin.}

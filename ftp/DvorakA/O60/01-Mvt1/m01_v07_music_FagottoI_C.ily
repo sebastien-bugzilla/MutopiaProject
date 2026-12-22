@@ -70,7 +70,7 @@ musicFagottoIMvtI = \relative c {
 		d,4\ff r r
 		r r a-.
 % Bars 51 to 55
-		fis2 r4
+		fis2-^ r4
 		r r a-.
 		fis-. fis-. r
 		r d'-. r
@@ -407,8 +407,8 @@ musicFagottoIMvtI = \relative c {
 % Bars 341 to 345
 	r r \partCombineApart a,(
 	e'2 dis4
-	e2 g4)~
-	g^( fis d~
+	e2 g4~
+	g fis d~
 	d2.)
 % Bars 346 to 350
 	d2( g4)

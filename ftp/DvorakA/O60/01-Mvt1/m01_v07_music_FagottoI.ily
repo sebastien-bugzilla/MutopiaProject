@@ -9,7 +9,7 @@ musicFagottoIMvtI = \relative c {
 	\key d \major
 %	\transposition a
 % Bars 1 to 5
-	R2.*2
+	\mmrnDown R2.*2
 	
 	\repeat volta 2 {
 		r4 r a(\p
@@ -28,8 +28,8 @@ musicFagottoIMvtI = \relative c {
 		r r a,(
 		e'2\< dis4
 % Bars 16 to 20
-		e2)\! g4~
-		g(\> fis d~\!
+		e2)\! g4(~
+		g\> fis d~\!
 		d2.)\<
 		d2(\f g4)
 		b2._\dimmarkup~
@@ -54,9 +54,9 @@ musicFagottoIMvtI = \relative c {
 % Bars 36 to 40
 		f'-.\fz g,-.g'-.\fz
 		d-. g,-. r
-		d'2\fz g,4-.->
+		\dynEO #'(0.3 . -8) d'2^\fz g,4-.->
 		d'-.-> d-.->\fz g,-.
-		f'-.\fz g,-. g'-.\fz
+		\dynEO #'(0 . -8) f'-.^\fz g,-. g'-.\fz
 % Bars 41 to 45
 		b,-. g'-.\fz g,-.
 		g'-.\fz e,-. g'-.\fz
@@ -67,10 +67,10 @@ musicFagottoIMvtI = \relative c {
 		gis g8\<-. a-. cis-. e-. 
 		a-. cis-. e-. g-. e-. cis-. 
 		\stemUp a-. g-. e-. cis-. a-. a'-.\! \stemNeutral \mark \default
-		d,4-\offset X-offset #6 _\ffgrandiosoD r r
+		\tempoXoffset #1.2 d,4\ff r r
 		r r a-.
 % Bars 51 to 55
-		fis2 r4
+		fis2-^ r4
 		r r a-.
 		fis-. fis-. r
 		r d'-. r
@@ -79,7 +79,7 @@ musicFagottoIMvtI = \relative c {
 		b2.\fz
 		d4(\< d' cis8\! b)
 		a2.\fz
-		c2(-^ b8 a)
+		\marcatoUpperSlur c2(-^ b8 a)
 		g2 c4\fz
 % Bars 61 to 65
 		b8( a g4) c\fz
@@ -184,14 +184,14 @@ musicFagottoIMvtI = \relative c {
 		b8-. dis( e fis) e4->(
 		fis8-.) dis( e fis) e4->(
 % Bars 146 to 150
-		fis8-.) \shape #'((0 . -1)(0 . 0.5)(0 . 0)(0 . 0)) Slur dis( e fis b, cis
+		fis8-.) dis( e fis b, cis
 		dis\> fis, ais b dis, e)\!
 		fis4\p r r
 		fis r r
 		g_\crescmarkup r r
 % Bars 151 to 155
 		a r r
-		r r a-\offset X-offset -3 _\fmarcato-^
+		r r a_\fmarcato-^
 		a-^ fis8-^ g-^ a4-^
 		r r a-^
 		a8( fis) g-. a-. dis,4-^
@@ -243,7 +243,7 @@ musicFagottoIMvtI = \relative c {
 % Bars 191 to 195
 		}
 		{
-			d4 r r
+			\tempoXoffset #1.5 d4 r r
 			r r fis,(\mp
 			b8) r b r r4
 			R2.*2
@@ -324,7 +324,7 @@ musicFagottoIMvtI = \relative c {
 	b4) r r 
 	R2.*2
 	
-	<<c2.( {\hairpinShorten #'(-0.5 . -1.5) s8\p\< s s s \hairpinShorten #'(1.5 . 0) s\> s} >>
+	<<c2.( {\hairpinShorten #'(-0.5 . -1.3) s8\p\< s s s \hairpinShorten #'(1.3 . 0) s\> s} >>
 	b4)\! r r
 % Bars 266 to 270
 	R2.*2
@@ -336,7 +336,7 @@ musicFagottoIMvtI = \relative c {
 	cis!-- r r
 	R2.*2
 	
-	<<d2.( {\hairpinShorten #'(-0.5 . -1.5) s8\pp\< s s s \hairpinShorten #'(1.5 . 0) s\> s}>>
+	<<d2.( {\hairpinShorten #'(-0.5 . -1.7) s8\pp\< s s s \hairpinShorten #'(1.7 . 0) s\> s}>>
 	cis4)\! r r
 % Bars 276 to 280
 	R2.*2
@@ -397,7 +397,7 @@ musicFagottoIMvtI = \relative c {
 	e2.~
 	e~
 	e2 e4-. \mark \default
-	fis-. r r
+	\tempoDown \tempoEO #'(0 . 10.5) fis-. r r
 	R2.*5
 % Bars 331 to 335
 	
@@ -414,8 +414,8 @@ musicFagottoIMvtI = \relative c {
 % Bars 341 to 345
 	r r a,(
 	e'2\< dis4
-	e2 g4\!)~
-	g(\> fis\! d\fp~
+	e2 g4\!~
+	g\> fis\! d\fp~
 	d2.)\<
 % Bars 346 to 350
 	d2(\f g4)
@@ -427,7 +427,7 @@ musicFagottoIMvtI = \relative c {
 	R2.*3
 	
 	
-	fis8-.\f r g4.\fz( fis8)
+	\dynEO #'(0 . -8) fis8-.^\f r \dynEO #'(0 . -8) g4.^\fz( fis8)
 	e!-! fis-! g-! g-! fis-! e-! 
 % Bars 356 to 360
 	dis4-. b-. r
@@ -444,15 +444,15 @@ musicFagottoIMvtI = \relative c {
 % Bars 366 to 370
 	d'-> d-> g,->
 	f'-> g,-> g'->
-	b,-. g'-.\fz g,-.
-	g'-.\fz e,-. g'-.\fz
-	\dynEO #'(0 . 1) ais,2\ff ais4~\fz
+	b,-. \dynEO #'(0 . -10.7) g'-.^\fz g,-.
+	\dynEO #'(0 . -10.7) g'-.^\fz e,-. \dynEO #'(0 . -10.7) g'-.^\fz
+	ais,2\ff ais4~\fz
 % Bars 371 to 375
 	ais a2\fz
 	gis\fz g4~\fz
 	g fis2\fz \mark \default
 	f4-. r r
-	r4 \hairpinShorten #'(-0.3 . -1) b(\p\<^\solo c\!
+	r4 \hairpinShorten #'(-0.3 . -1) b(\p\< c\!
 % Bars 376 to 380
 	d\> b)\! r
 	r e(\pp f)
@@ -469,7 +469,7 @@ musicFagottoIMvtI = \relative c {
 	R2.*3
 	
 	
-	\ni \mmrPos #-4 R2.
+	\ni \mmrPos #-4 \tweak extra-offset #'(0.5 . 0) R2.
 	\mmrPos #-4 R
 % Bars 391 to 395
 	\mmrPos #-4 R \no
@@ -557,7 +557,7 @@ musicFagottoIMvtI = \relative c {
 	c-^ a8-. bes-. c4-^
 % Bars 461 to 465
 	r r c-^
-	c8( a) bes-. c-. fis,4
+	c8( a) bes-. c-. fis,!4
 	bes8( g) a-. bes-. e,4
 	a8(_\crescmarkup f) g-. a-. d,4~
 	d bes'8( g) a-. bes-.
@@ -654,7 +654,7 @@ musicFagottoIMvtI = \relative c {
 	d4 r r
 	R2.
 % Bars 546 to 550
-	R2.*5
+	\tempoXoffset #-2 R2.*5
 	
 	
 	

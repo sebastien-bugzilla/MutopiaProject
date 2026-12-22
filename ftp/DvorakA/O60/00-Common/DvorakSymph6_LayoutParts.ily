@@ -5,6 +5,7 @@
 %#                         L A Y O U T   S E C T I O N                         #
 %###############################################################################
 #(set-global-staff-size 19)
+#(ly:set-option 'debug-skylines #f)
 \layout {
 	#(layout-set-staff-size 19)
 %	\set Score.alternativeNumberingStyle = #'numbers
@@ -36,6 +37,7 @@
 %		\override DynamicText.transparent = ##t
 %		\override Accidental.transparent = ##t
 %		\override MultiMeasureRestNumber.transparent = ##t
+%		\override MultiMeasureRest.transparent = ##t
 %		\override Script.transparent = ##t
 %		\override Tie.transparent = ##t
 %		\override StemTremolo.transparent = ##t

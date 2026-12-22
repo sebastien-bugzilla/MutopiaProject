@@ -22,7 +22,7 @@
 \include "./00-Common/DvorakSymph6_NameVoice.ily"
 \include "./00-Common/DvorakSymph6_CueVoice.ily"
 \include "./00-Common/DvorakSymph6_Tempi.ily"
-%\include "./00-Common/DvorakSymph6_Format_Part04_Fagotte.ily"
+\include "./00-Common/DvorakSymph6_Format_Part04_Fagotti.ily"
 \include "./01-Mvt1/m01_v07_music_FagottoI.ily"
 \include "./02-Mvt2/m02_v07_music_FagottoI.ily"
 \include "./03-Mvt3/m03_v07_music_FagottoI.ily"
@@ -43,20 +43,20 @@
 			}
 		}
 		subsubtitle = \markup { 
-			"Antonín Dvořák — Symphony No. 6 in D Major Op.60 (B.112) — Fagotte"
+			"Antonín Dvořák — Symphony No. 6 in D Major Op.60 (B.112) — Fagotti"
 		}
 		instrument = \markup {
-			"Fagotte"
+			"Fagotti"
 		}
 	}
 	\score {
 		\new Staff <<
-%			\new Voice {
-%				\formatFagottoIMvtI
-%			}
-%			\new Voice {
-%				\keepWithTag #'(fagottoI) \tempiPartMvtI
-%			}
+			\new Voice {
+				\formatFagottoIMvtI
+			}
+			\new Voice {
+				\keepWithTag #'(fagottoI) \tempiPartMvtI
+			}
 			\new Voice {
 				\InCueContext \cueVoiceFagottoIMvtI
 			}
@@ -75,12 +75,12 @@
 	}
 	\score {
 		\new Staff <<
-%			\new Voice {
-%				\formatFagottoIMvtII
-%			}
-%			\new Voice {
-%				\keepWithTag #'(fagottoI) \tempiPartMvtII
-%			}
+			\new Voice {
+				\formatFagottoIMvtII
+			}
+			\new Voice {
+				\keepWithTag #'(fagottoI) \tempiPartMvtII
+			}
 			\new Voice {
 				\InCueContext \cueVoiceFagottoIMvtII
 			}
@@ -91,20 +91,28 @@
 		\header {
 			breakbefore = ##f
 			piece = \markup {
-				\vspace #2.6 \bold 2.
+				\vspace #1 \bold 2.
 			}
 		}
 		\layout {
 		}
 	}
+	\pageBreak
+	\markup {
+		\vspace #25.35
+		\abs-fontsize #20
+		\fill-line {
+			"This page left blank to facilitate page turns."
+		}
+	}
 	\score {
 		\new Staff <<
-%			\new Voice {
-%				\formatFagottoIMvtIII
-%			}
-%			\new Voice {
-%				\keepWithTag #'(fagottoI) \tempiPartMvtIII
-%			}
+			\new Voice {
+				\formatFagottoIMvtIII
+			}
+			\new Voice {
+				\keepWithTag #'(fagottoI) \tempiPartMvtIII
+			}
 			\new Voice {
 				\InCueContext \cueVoiceFagottoIMvtIII
 			}
@@ -113,9 +121,9 @@
 			}
 		>>
 		\header {
-			breakbefore = ##f
+			breakbefore = ##t
 			piece = \markup {
-				\vspace #1.9 \bold {3. Scherzo. (Furiant.)}
+				\bold {3. Scherzo. (Furiant.)}
 			}
 		}
 		\layout {
@@ -123,12 +131,12 @@
 	}
 	\score {
 		\new Staff <<
-%			\new Voice {
-%				\formatFagottoIMvtIV
-%			}
-%			\new Voice {
-%				\keepWithTag #'(fagottoI) \tempiPartMvtIV
-%			}
+			\new Voice {
+				\formatFagottoIMvtIV
+			}
+			\new Voice {
+				\keepWithTag #'(fagottoI) \tempiPartMvtIV
+			}
 			\new Voice {
 				\InCueContext \cueVoiceFagottoIMvtIV
 			}
@@ -139,7 +147,7 @@
 		\header {
 			breakbefore = ##f
 			piece = \markup {
-				\bold {4. Finale.}
+				\vspace #2 \bold {4. Finale.}
 			}
 		}
 		\layout {
@@ -147,12 +155,12 @@
 	}
 	\score {
 		\new Staff <<
-%			\new Voice {
-%				\formatFagottoIIMvtI
-%			}
-%			\new Voice {
-%				\keepWithTag #'(fagottoII) \tempiPartMvtI
-%			}
+			\new Voice {
+				\formatFagottoIIMvtI
+			}
+			\new Voice {
+				\keepWithTag #'(fagottoII) \tempiPartMvtI
+			}
 			\new Voice {
 				\InCueContext \cueVoiceFagottoIIMvtI
 			}
@@ -171,12 +179,12 @@
 	}
 	\score {
 		\new Staff <<
-%			\new Voice {
-%				\formatFagottoIIMvtII
-%			}
-%			\new Voice {
-%				\keepWithTag #'(fagottoII) \tempiPartMvtII
-%			}
+			\new Voice {
+				\formatFagottoIIMvtII
+			}
+			\new Voice {
+				\keepWithTag #'(fagottoII) \tempiPartMvtII
+			}
 			\new Voice {
 				\InCueContext \cueVoiceFagottoIIMvtII
 			}
@@ -187,20 +195,28 @@
 		\header {
 			breakbefore = ##f
 			piece = \markup {
-				\bold 2.
+				\vspace #1 \bold 2.
 			}
 		}
 		\layout {
 		}
 	}
+	\pageBreak
+	\markup {
+		\vspace #25.35
+		\abs-fontsize #20
+		\fill-line {
+			"This page left blank to facilitate page turns."
+		}
+	}
 	\score {
 		\new Staff <<
-%			\new Voice {
-%				\formatFagottoIIMvtIII
-%			}
-%			\new Voice {
-%				\keepWithTag #'(fagottoII) \tempiPartMvtIII
-%			}
+			\new Voice {
+				\formatFagottoIIMvtIII
+			}
+			\new Voice {
+				\keepWithTag #'(fagottoII) \tempiPartMvtIII
+			}
 			\new Voice {
 				\InCueContext \cueVoiceFagottoIIMvtIII
 			}
@@ -209,7 +225,7 @@
 			}
 		>>
 		\header {
-			breakbefore = ##f
+			breakbefore = ##t
 			piece = \markup {
 				\bold {3. Scherzo. (Furiant.)}
 			}
@@ -219,12 +235,12 @@
 	}
 	\score {
 		\new Staff <<
-%			\new Voice {
-%				\formatFagottoIIMvtIV
-%			}
-%			\new Voice {
-%				\keepWithTag #'(fagottoII) \tempiPartMvtIV
-%			}
+			\new Voice {
+				\formatFagottoIIMvtIV
+			}
+			\new Voice {
+				\keepWithTag #'(fagottoII) \tempiPartMvtIV
+			}
 			\new Voice {
 				\InCueContext \cueVoiceFagottoIIMvtIV
 			}
@@ -235,7 +251,7 @@
 		\header {
 			breakbefore = ##f
 			piece = \markup {
-				\bold {4. Finale.}
+				\vspace #2.5 \bold {4. Finale.}
 			}
 		}
 		\layout {

@@ -24,13 +24,13 @@ musicFagottoIIMvtIV = \relative c {
 % Bars 11 to 15
 	cis e,2( d4)
 	cis r r2
-	e4.( e8 e4 d)
+	\tempoXoffset #6 e4.( e8 e4 d)
 	cis r r2
 	R1
 % Bars 16 to 20
-	a8(-\offset X-offset -2 _\ppocoa-pococresc a' gis fis e fis d e)
+	\beamOffset #'(0.5 . 0) a8(-\offset X-offset -2 _\ppocoa-pococrescII a' gis fis e fis d e)
 	cis4. cis8 cis4( b)
-	a8( a' gis fis e fis d e)
+	\beamOffset #'(0.5 . 0) a8( a' gis fis e fis d e)
 	cis4. cis8 cis4( b)
 	cis4.\mf cis8\< cis4-. \once \stemUp dis-.\!
 % Bars 21 to 25
@@ -43,18 +43,18 @@ musicFagottoIIMvtIV = \relative c {
 	e) c-. ais-. e'(
 	d) b-. gis-. d'(
 	c) r d,,2~
-	d2. \once \stemUp d'4(->
-	cis bes g) \once \stemUp d'(->
+	d2. d'4(->
+	cis bes g) d'(->
 % Bars 31 to 35
-	cis bes g) \stemUp e'(->
-	d \stemNeutral cis bes) bes(->
-	a g e) \once \stemUp d'(->
-	cis bes g) \once \stemUp d'(->
+	cis bes g) e'(->
+	d cis bes) bes(->
+	a g e) d'(->
+	cis bes g) d'(->
 	cis bes g) g'-.
 % Bars 36 to 40
 	e-. cis-. a-. g-.
 	e-. cis-. a'-. a-. \mark \default
-	d8(_\ffgrandioso fis a g fis e d cis)
+	\tempoXoffset #1.3 d8(\ff fis a g fis e d cis)
 	b( cis d cis b a g a)
 	fis r d'( e fis g a g)
 % Bars 41 to 45
@@ -77,7 +77,7 @@ musicFagottoIIMvtIV = \relative c {
 	a4 a2.\fz~
 % Bars 56 to 60
 	a4 a2.\fz(
-	gis4) d'!2.\fz~
+	gis4) d'2.\fz~
 	d4 d2.\fz~
 	d4 d2.\fz~
 	d4 d2.\fz
@@ -91,12 +91,13 @@ musicFagottoIIMvtIV = \relative c {
 	e,8(_\pdim d' cis b) r2
 	R1*2
 	\mark \default
-	R1*13
+	\mmrLength #14 R1*8
 	
 % Bars 71 to 75
 	
 % Bars 76 to 80
 	
+	R1*5
 % Bars 81 to 85
 	
 	\ni \mmrPos #-4 R1
@@ -248,7 +249,7 @@ musicFagottoIIMvtIV = \relative c {
 	R1
 	\ni \mmrPos #-4 R1 \no
 % Bars 206 to 210
-	r2 r4 \tuplet 3/2 4 {g'8(\f\< a b)\!}
+	r2 r4 \tuplet 3/2 4 {g'8(-\offset X-offset #-1 \f\< a b)\!}
 	c4-.\ff g-. c2->
 	g4-> \tuplet 3/2 4 {g8( f e)} f4-> \tuplet 3/2 4 {f8( e d)}
 	c4 g'-. c2->
@@ -256,7 +257,7 @@ musicFagottoIIMvtIV = \relative c {
 % Bars 211 to 215
 	e4-. r r2
 	R1
-	\ni \mmrPos #6 R1
+	\ni \mmrPos #7 \tweak extra-offset #'(0.5 . 0) R1
 	\mmrPos #4 R
 	\mmrPos #4 R \no \mark \default
 % Bars 216 to 220
@@ -301,7 +302,7 @@ musicFagottoIIMvtIV = \relative c {
 	
 	\mark \default
 	\ni \mmrPos #-4 R1
-	\mmrPos #-4 R
+	\mmrPos #-7 R
 	\mmrPos #-4 R \no
 % Bars 256 to 260
 	\once \voiceTwo r2 r4 f'-.\f
@@ -375,8 +376,8 @@ musicFagottoIIMvtIV = \relative c {
 % Bars 316 to 320
 	\mmrPos #-6 R 
 	\mmrPos #-6 R \no
-	R1
-	r2 r4 e'(_\pptranquillo
+	\tempoXoffset #-2 R1
+	r2 r4 e'(\pp
 	d fis a g
 % Bars 321 to 325
 	fis e fis g
@@ -387,7 +388,7 @@ musicFagottoIIMvtIV = \relative c {
 % Bars 326 to 330
 	
 	r4 d(\p cis! c
-	b) \once \stemUp d,2( c4
+	b) d,2( c4
 	b) r r2
 	d4.( d8 d4 c)
 % Bars 331 to 335
@@ -516,7 +517,7 @@ musicFagottoIIMvtIV = \relative c {
 	
 	
 	
-	r2 r4 a-.\f \section \mark \default
+	r2 r4 a-.\f \section \markXoffset #-0.2 \mark \default
 	d-. r r g-.
 % Bars 441 to 445
 	fis-. r r e-.
@@ -552,12 +553,12 @@ musicFagottoIIMvtIV = \relative c {
 	g-> r r g->
 	g-> r r a->
 	b-> r r b->
-	b-> r r cis!->
+	b-> r r cis->
 	fis-> cis fis-> cis
 % Bars 471 to 475
 	fis-> cis fis-> e
 	d-> a d-> a
-	d-> a d-> g, \mark #11
+	d-> a d-> g, \markXoffset #-0.2 \mark #11
 	fis'2.\ff gis4( 
 	fis) gis( fis) r
 % Bars 476 to 480
@@ -600,7 +601,7 @@ musicFagottoIIMvtIV = \relative c {
 	a4-. b!-. c-. cis-.
 	d-. e-. fis-. g-.
 	a-. b-. cis-. d-.
-	g,,1-\tweak X-offset #-2 \ff->~
+	g,,1\ff->~
 	g
 % Bars 511 to 515
 	c,->~
@@ -615,7 +616,7 @@ musicFagottoIIMvtIV = \relative c {
 	b-> d-. a-> cis-.
 	g-> b-. fis-> a-. \mark \default
 % Bars 521 to 525
-	g2^\ten r
+	\noteHeadEsw #'(-1.7 . 0) g2^\ten \revertNoteHeadEsw r
 	g^\ten r
 	e^\ten r
 	e^\ten r

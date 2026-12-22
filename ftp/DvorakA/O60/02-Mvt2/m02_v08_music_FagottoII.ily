@@ -9,7 +9,7 @@ musicFagottoIIMvtII = \relative c {
 	\key bes \major
 %	\transposition a
 % Bars 1 to 5
-	R2*2
+	\mmrLength #22 R2*2
 	
 	\ni \mmrPos #-4 R2 \no
 	f8\fp\>( f,4) f8(
@@ -40,7 +40,7 @@ musicFagottoIIMvtII = \relative c {
 	\mmrPos #-4 R
 	\mmrPos #-4 R \no
 	R2*2
-	\section \mark \default
+	\section \markXoffset #-0.2 \mark \default
 	r4 d'--\pp
 % Bars 36 to 40
 	d-- d--
@@ -58,7 +58,7 @@ musicFagottoIIMvtII = \relative c {
 	
 	
 	\ni \mmrPos #-4 R2
-	\mmrPos #4 R
+	\mmrPos #-7 R
 	\mmrPos #-4 R \no
 % Bars 51 to 55
 	\once \voiceOne r8 ees,\p\< ees ees\!
@@ -76,7 +76,7 @@ musicFagottoIIMvtII = \relative c {
 	R2
 % Bars 66 to 70
 	\ni \mmrPos #-4 R2
-	\mmrPos #-4 R \no
+	\mmrPos #-6 R \no
 	r4 f,8\pp r
 	r f r4
 	r f--
@@ -95,8 +95,8 @@ musicFagottoIIMvtII = \relative c {
 % Bars 81 to 85
 	R2*2
 	
-	r8 \hairpinShorten #'(-0.5 . -0.5) c,4.\mf\<
-	f8\f[ f'] f,[ f']
+	r8 \hairpinShorten #'(-0.5 . -0.5) c,4.-\tweak extra-offset #'(0 . -9.3) ^\mf-\tweak extra-offset #'(0 . -9.3) ^\<
+	f8-\tweak extra-offset #'(0 . -9.3) ^\f[ f'] f,[ f']
 	f,[ f']_\dimmarkup f,[ fis']
 % Bars 86 to 90
 	g\p r r4
@@ -109,12 +109,12 @@ musicFagottoIIMvtII = \relative c {
 	g
 	c8) r r4
 	R2
-	\ni \mmrPos #-4 R2
+	\ni \mmrPos #-4 \tempoEO #'(0.5 . -0.3) R2
 % Bars 96 to 100
 	\mmrPos #-4 R
 	\mmrPos #-4 R \no
 	r8 r16 f,16\f-. bes(\< f)\! d-. c-.
-	bes8-\offset X-offset #-3 \ff^> a'^> g^> fis^>
+	bes8\ff-> a'-> g-> fis->
 	g4-> c,->
 % Bars 101 to 105
 	f8 r r4
@@ -136,7 +136,7 @@ musicFagottoIIMvtII = \relative c {
 	\ni \mmrPos #-4 R2
 % Bars 116 to 120
 	\mmrPos #-4 R \no
-	c'!2\p~
+	c'2\p~
 	c
 	b~\<
 	b\!
@@ -144,7 +144,7 @@ musicFagottoIIMvtII = \relative c {
 	ees!\pp~
 	ees
 	c,,\p~
-	c-\pocoapococrescendo
+	c^\pocoapoco-crescendo
 	c~
 % Bars 126 to 130
 	c
@@ -157,9 +157,9 @@ musicFagottoIIMvtII = \relative c {
 	R2*3
 	
 	
-	\ni \mmrPos #-4 R2
+	\ni \mmrPos #-6 R2
 % Bars 136 to 140
-	\mmrPos #-4 R
+	\mmrPos #-6 R
 	\mmrPos #-4 R
 	\mmrPos #-4 R
 	\mmrPos #-4 R \no \mark \default
@@ -193,9 +193,9 @@ musicFagottoIIMvtII = \relative c {
 	ees\pp f~
 	f8 r r4
 % Bars 166 to 170
-	R2*3
+	R2*2
 	
-	\mark \default
+	\mmrLength #11 R2 \mark \default
 	bes,2\p~
 	bes8 bes'4\<( a16 g\!
 % Bars 171 to 175
@@ -209,9 +209,9 @@ musicFagottoIIMvtII = \relative c {
 	f) ees'\<->-. d->-. des->-. c->-. bes->-. a->-. g->-.\!
 	fis8-.->\ff r g-^-. r
 	c,-^-. r r4
-	f2\p\>~
+	f2\p\>(~
 % Bars 181 to 185
-	f\pp(
+	f\pp
 	bes8) r r4
 	R2
 	g'2_\fpdim~
@@ -225,7 +225,7 @@ musicFagottoIIMvtII = \relative c {
 % Bars 191 to 195
 	R2*2
 	
-	e2(-\offset X-offset -2 _\ppespr
+	e2(_\ppespr
 	f8) r r4
 	R2*2
 % Bars 196 to 200

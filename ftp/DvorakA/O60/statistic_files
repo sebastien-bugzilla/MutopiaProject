@@ -5,7 +5,7 @@
     256     611    5584 20_DvorakSymph6_Part01_Flauti.ly
     260     624    5519 20_DvorakSymph6_Part02_Oboi.ly
     260     625    5847 20_DvorakSymph6_Part03_Clarinetti.ly
-    244     625    5436 20_DvorakSymph6_Part04_Fagotti.ly
+    260     619    5675 20_DvorakSymph6_Part04_Fagotti.ly
     444    1077    8799 20_DvorakSymph6_Part05_Corni.ly
     244     626    5393 20_DvorakSymph6_Part06_Trombe.ly
     244     628    5416 20_DvorakSymph6_Part07_Tromboni.ly
@@ -15,8 +15,8 @@
     144     394    3552 20_DvorakSymph6_Part11_Viola.ly
     157     418    4007 20_DvorakSymph6_Part12_Violoncello.ly
     144     394    3726 20_DvorakSymph6_Part13_Contrabasso.ly
-     72     249    1698 test.ly
-  11536   39741  216880 00-Common/DvorakSymph6_CueVoice.ily
+     19      66     428 test.ly
+  11539   39966  218453 00-Common/DvorakSymph6_CueVoice.ily
     322    1717   14292 00-Common/DvorakSymph6_Format_Cond_Mvt01.ily
     134     686    5958 00-Common/DvorakSymph6_Format_Cond_Mvt02.ily
     210    1050    9195 00-Common/DvorakSymph6_Format_Cond_Mvt03.ily
@@ -24,7 +24,7 @@
    1034    2376   30446 00-Common/DvorakSymph6_Format_Part01_Flauti.ily
    1218    2790   35761 00-Common/DvorakSymph6_Format_Part02_Oboi.ily
    1250    2862   36719 00-Common/DvorakSymph6_Format_Part03_Clarinetti.ily
-   1166    2673   34230 00-Common/DvorakSymph6_Format_Part04_Fagotti.ily
+   1342    3069   39297 00-Common/DvorakSymph6_Format_Part04_Fagotti.ily
    1578    3620   46551 00-Common/DvorakSymph6_Format_Part05_Corni.ily
     538    1260   16114 00-Common/DvorakSymph6_Format_Part06_Trombe.ily
     806    1867   23868 00-Common/DvorakSymph6_Format_Part07_Tromboni.ily
@@ -34,18 +34,19 @@
     730    1682   21408 00-Common/DvorakSymph6_Format_Part11_Viola.ily
     714    1646   21021 00-Common/DvorakSymph6_Format_Part12_Violoncello.ily
     634    1466   18717 00-Common/DvorakSymph6_Format_Part13_Contrabasso.ily
-    339    1115   17853 00-Common/DvorakSymph6_Format_temp.ily
+    339    1213   19263 00-Common/DvorakSymph6_Format_temp.ily
      35     292    2024 00-Common/DvorakSymph6_Header.ily
      70     269    2498 00-Common/DvorakSymph6_LayoutConductors.ily
-     79     293    2885 00-Common/DvorakSymph6_LayoutParts.ily
+     81     301    2969 00-Common/DvorakSymph6_LayoutParts.ily
      65     280    2523 00-Common/DvorakSymph6_NameGrandStaff.ily
     510    1579   11890 00-Common/DvorakSymph6_NameStaff.ily
-    665    2296   18951 00-Common/DvorakSymph6_NameVoice.ily
+    665    2296   18959 00-Common/DvorakSymph6_NameVoice.ily
      70     192    1680 00-Common/DvorakSymph6_PaperConductors.ily
      60     163    1442 00-Common/DvorakSymph6_PaperParts.ily
-    633    1809   15887 00-Common/DvorakSymph6_Shortcuts.ily
-    982    3325   25765 00-Common/DvorakSymph6_Tempi.ily
+    652    1862   16214 00-Common/DvorakSymph6_Shortcuts.ily
+    982    3324   25773 00-Common/DvorakSymph6_Tempi.ily
      33     164    1133 00-Common/DvorakSymph6_timeMvt.ily
+    668    1513   19444 00-Common/test.ily
     615    1867   10061 01-Mvt1/m01_v01_music_FlautoI_C.ily
     630    1769    8590 01-Mvt1/m01_v01_music_FlautoI.ily
     603    1531    7618 01-Mvt1/m01_v02_music_FlautoII_C.ily
@@ -56,12 +57,12 @@
     666    1842    9086 01-Mvt1/m01_v04_music_OboeII.ily
     643    2112   11359 01-Mvt1/m01_v05_music_ClarinettoI_C.ily
     671    1946    9461 01-Mvt1/m01_v05_music_ClarinettoI.ily
-    643    1770    8535 01-Mvt1/m01_v06_music_ClarinettoII_C.ily
+    643    1773    8557 01-Mvt1/m01_v06_music_ClarinettoII_C.ily
     670    1915    9292 01-Mvt1/m01_v06_music_ClarinettoII.ily
-    655    2079   11052 01-Mvt1/m01_v07_music_FagottoI_C.ily
-    674    2022    9867 01-Mvt1/m01_v07_music_FagottoI.ily
-    655    1903    9031 01-Mvt1/m01_v08_music_FagottoII_C.ily
-    671    2023    9971 01-Mvt1/m01_v08_music_FagottoII.ily
+    655    2079   11051 01-Mvt1/m01_v07_music_FagottoI_C.ily
+    674    2047   10037 01-Mvt1/m01_v07_music_FagottoI.ily
+    655    1903    9033 01-Mvt1/m01_v08_music_FagottoII_C.ily
+    671    2016    9965 01-Mvt1/m01_v08_music_FagottoII.ily
     591    1502    7495 01-Mvt1/m01_v09_music_CornoI_C.ily
     635    1690    8141 01-Mvt1/m01_v09_music_CornoI.ily
     639    1453    7075 01-Mvt1/m01_v10_music_CornoII_C.ily
@@ -108,9 +109,9 @@
     236     643    3303 02-Mvt2/m02_v06_music_ClarinettoII_C.ily
     245     762    3839 02-Mvt2/m02_v06_music_ClarinettoII.ily
     236     765    4471 02-Mvt2/m02_v07_music_FagottoI_C.ily
-    249     781    3989 02-Mvt2/m02_v07_music_FagottoI.ily
+    249     788    4037 02-Mvt2/m02_v07_music_FagottoI.ily
     241     626    3230 02-Mvt2/m02_v08_music_FagottoII_C.ily
-    245     700    3618 02-Mvt2/m02_v08_music_FagottoII.ily
+    245     720    3757 02-Mvt2/m02_v08_music_FagottoII.ily
     230     752    4203 02-Mvt2/m02_v09_music_CornoI_C.ily
     250     846    4344 02-Mvt2/m02_v09_music_CornoI.ily
     235     689    3330 02-Mvt2/m02_v10_music_CornoII_C.ily
@@ -150,9 +151,9 @@
     506    1405    6839 03-Mvt3/m03_v06_music_ClarinettoII_C.ily
     510    1440    6958 03-Mvt3/m03_v06_music_ClarinettoII.ily
     502    1400    7465 03-Mvt3/m03_v07_music_FagottoI_C.ily
-    534    1459    7325 03-Mvt3/m03_v07_music_FagottoI.ily
-    478    1305    6316 03-Mvt3/m03_v08_music_FagottoII_C.ily
-    516    1418    7090 03-Mvt3/m03_v08_music_FagottoII.ily
+    534    1486    7416 03-Mvt3/m03_v07_music_FagottoI.ily
+    478    1305    6318 03-Mvt3/m03_v08_music_FagottoII_C.ily
+    516    1425    7044 03-Mvt3/m03_v08_music_FagottoII.ily
     446    1153    6012 03-Mvt3/m03_v09_music_CornoI_C.ily
     481    1201    6082 03-Mvt3/m03_v09_music_CornoI.ily
     446    1097    5480 03-Mvt3/m03_v10_music_CornoII_C.ily
@@ -190,9 +191,9 @@
     607    2046    8987 04-Mvt4/m04_v06_music_ClarinettoII_C.ily
     649    2201    9732 04-Mvt4/m04_v06_music_ClarinettoII.ily
     660    2814   13363 04-Mvt4/m04_v07_music_FagottoI_C.ily
-    676    2739   11978 04-Mvt4/m04_v07_music_FagottoI.ily
+    676    2747   12005 04-Mvt4/m04_v07_music_FagottoI.ily
     660    2519   10778 04-Mvt4/m04_v08_music_FagottoII_C.ily
-    669    2538   11200 04-Mvt4/m04_v08_music_FagottoII.ily
+    670    2557   11326 04-Mvt4/m04_v08_music_FagottoII.ily
     567    1822    8865 04-Mvt4/m04_v09_music_CornoI_C.ily
     595    1894    8619 04-Mvt4/m04_v09_music_CornoI.ily
     567    1679    7671 04-Mvt4/m04_v10_music_CornoII_C.ily
@@ -225,4 +226,4 @@
     689    2910   12547 04-Mvt4/m04_v23_music_Violoncello.ily
     670    2417   10500 04-Mvt4/m04_v24_music_Contrabasso_C.ily
     674    2463   10750 04-Mvt4/m04_v24_music_Contrabasso.ily
- 118306  367777 2113658 total
+ 119138  369989 2141122 total

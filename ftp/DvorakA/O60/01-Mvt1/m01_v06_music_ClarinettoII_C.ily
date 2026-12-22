@@ -403,7 +403,7 @@ musicClarinettoIIMvtI = \relative c'' {
 % Bars 341 to 345
 	
 	
-	r4 r c\p 
+	r4 r c-\offset X-offset 0.5 \p 
 	c2\< bes4
 	c d c\!
 % Bars 346 to 350

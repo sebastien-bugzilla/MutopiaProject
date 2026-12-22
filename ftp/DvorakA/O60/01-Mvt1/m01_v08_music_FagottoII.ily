@@ -9,7 +9,7 @@ musicFagottoIIMvtI = \relative c {
 	\key d \major
 %	\transposition a
 % Bars 1 to 5
-	R2.*2
+	\mmrnDown R2.*2
 	
 	\repeat volta 2 {
 		r4 r a(\p
@@ -18,9 +18,9 @@ musicFagottoIIMvtI = \relative c {
 % Bars 6 to 10
 		d) d-. r
 		R2.
-		r4 r d,^\<
-		b2.^\f^\>(
-		e2)^\p b'4(
+		r4 r d,\<
+		b2.\f\>(
+		e2)\p b'4(
 % Bars 11 to 15
 		e2) r4 
 		r r bes(
@@ -28,8 +28,8 @@ musicFagottoIIMvtI = \relative c {
 		r r a,(
 		e2\< dis4
 % Bars 16 to 20
-		e2)\! g4~
-		g(\> fis d~\!
+		e2)\! g4(~
+		g\> fis d~\!
 		d2.)\<
 		g2.\f
 		b_\dimmarkup
@@ -54,9 +54,9 @@ musicFagottoIIMvtI = \relative c {
 % Bars 36 to 40
 		f'-.\fz g,-.g'-.\fz
 		d-. g,-. r
-		d'2-\offset X-offset 0.5 \fz g,4-.->
+		\dynEO #'(0.5 . -8) d'2^\fz g,4-.->
 		d'-.-> d-.->-\offset X-offset 0.5 \fz g,-.
-		f'-.\fz g,-. g'-.\fz
+		\dynEO #'(0 . -8.2) f'-.^\fz g,-. g'-.\fz
 % Bars 41 to 45
 		b,-. g'-.\fz g,-.
 		g'-.\fz e,-. g'-.\fz
@@ -66,18 +66,18 @@ musicFagottoIIMvtI = \relative c {
 % Bars 46 to 50
 		gis g8\<-. a-. cis-. e-. 
 		a-. cis-. e-. g-. e-. cis-. 
-		\stemUp a-. g-. e-. cis-. a-. a'-.\! \stemNeutral \mark \default
-		d,4-\offset X-offset #6 _\ffgrandiosoD r r
+		a-. g-. e-. cis-. a-. a'-.\! \mark \default
+		\tempoXoffset #1.2 d,4\ff r r
 		r r a-.
 % Bars 51 to 55
-		fis2 r4
+		fis2-^ r4
 		r r a-.
 		fis-. fis-. r
 		r d-. r
 		r r d\<-.
 % Bars 56 to 60
 		b2.\fz
-		d4(\< \once \stemUp d' cis8\! b)
+		d4(\< d' cis8\! b)
 		a2.\fz
 		c2(-^ b8 a)
 		g2 c4\fz
@@ -86,7 +86,7 @@ musicFagottoIIMvtI = \relative c {
 		b8( a g4) c\fz
 		b8( a g4) c\fz
 		b8( a g4) r
-		R2.*4
+		\mmrnDown R2.*4
 % Bars 66 to 70
 	
 	
@@ -151,7 +151,7 @@ musicFagottoIIMvtI = \relative c {
 		cis( d e)
 		f2.\<~
 		f
-		e4(\! cis!\! fis!)\!
+		e4(\! cis!\> fis!)\!
 		b,\p r r
 % Bars 121 to 125
 		R2.*5
@@ -167,7 +167,7 @@ musicFagottoIIMvtI = \relative c {
 		aes,\pp r bes
 % Bars 131 to 135
 		c r des
-		c r aes_\crescmarkup
+		c r aes-\offset X-offset -1.5 -\crescmarkup
 		aes r aes
 		aes r aes
 		aes r aes
@@ -184,7 +184,7 @@ musicFagottoIIMvtI = \relative c {
 		b,8-. dis'( e fis) e4->(
 		fis8-.) dis( e fis) e4->(
 % Bars 146 to 150
-		fis8-.) \shape #'((0 . -1)(0 . 0)(0 . 0)(0 . 0)) Slur dis( e fis b, cis
+		fis8-.) dis( e fis b, cis
 		dis\> fis, ais b dis, e)\!
 		dis4\p r r
 		dis r r
@@ -202,10 +202,10 @@ musicFagottoIIMvtI = \relative c {
 		g2_\crescmarkup fis4->~
 		fis fis-> fis->
 % Bars 161 to 165
-		\tuplet 3/2 4 {b,8(-\offset X-offset -2 \ff cis b} b'4) cis,-.
+		\tuplet 3/2 4 {b,8(\ff cis b} b'4) cis,-.
 		\tuplet 3/2 4 {dis8( e dis} b'4) e,-.
-		dis-. b-. fis'~
-		\tuplet 3/2 4 {fis8( gis fis)} fis2
+		dis-. b-. fis'(~
+		\tuplet 3/2 4 {fis8 gis fis)} fis2
 		\tuplet 3/2 4 {fis8( gis fis)} fis2
 % Bars 166 to 170
 		\tuplet 3/2 4 {fis8( gis fis)} fis2
@@ -243,7 +243,7 @@ musicFagottoIIMvtI = \relative c {
 % Bars 191 to 195
 		}
 		{
-			R2.*5
+			\tempoXoffset #1 \mmrnDown R2.*5
 	
 	
 	
@@ -251,20 +251,20 @@ musicFagottoIIMvtI = \relative c {
 % Bars 196 to 200
 		}
 	}
-	R2.*4
+	\mmrnDown R2.*4
 	
 	
 	
-	\ni \mmrPos #8 R2.
+	\ni \mmrPos #4 R2.
 % Bars 201 to 205
-	\mmrPos #8 R \no
+	\mmrPos #7 R \no
 	R2.*10
 % Bars 206 to 210
 	
 % Bars 211 to 215
 	
 	\ni \mmrPos #-4 R2.
-	\mmrPos #-6 R
+	\mmrPos #-4 R
 	\mmrPos #-4 R
 	\mmrPos #-4 R \no 
 % Bars 216 to 220
@@ -282,7 +282,7 @@ musicFagottoIIMvtI = \relative c {
 % Bars 226 to 230
 	e2 d8 c)
 	c4\pp( g c
-	g c g \mark \default
+	g c g \markXoffset #-0.2 \mark \default
 	c) r r
 	R2.*7
 % Bars 231 to 235
@@ -300,7 +300,7 @@ musicFagottoIIMvtI = \relative c {
 	R2.
 	fis4(\p g! a)
 % Bars 246 to 250
-	r a( g!8 fis)
+	r a( g8 fis)
 	fis4 r r
 	R2.
 	g4(_\crescmarkup aes bes)
@@ -309,7 +309,7 @@ musicFagottoIIMvtI = \relative c {
 	g4 r r
 	R2.
 	a,2.\f->
-	b4.->_\marc b8-! cis!-! d-!
+	b4.->_\marc b8-! cis-! d-!
 	cis4 r8 a'-! a-! e-!
 % Bars 256 to 260
 	f-. d16( e d8) b-. b-. d-.
@@ -321,7 +321,7 @@ musicFagottoIIMvtI = \relative c {
 	g4) r r
 	R2.*2
 	
-	<<d2.( {\hairpinShorten #'(-0.5 . -1) s8-\offset X-offset -1 \p\< s s s \hairpinShorten #'(1 . 0) s\> s} >>
+	<<d2.( {\hairpinShorten #'(-0.5 . -0.8) s8-\offset X-offset -1 \p\< s s s \hairpinShorten #'(0.8 . 0) s\> s} >>
 	g4)\! r r
 % Bars 266 to 270
 	R2.*2
@@ -333,7 +333,7 @@ musicFagottoIIMvtI = \relative c {
 	a4-- r r
 	R2.*2
 	
-	<<e2.( {\hairpinShorten #'(-0.5 . -1) s8-\offset X-offset -1 \pp\< s s s \hairpinShorten #'(1 . 0) s\> s}>>
+	<<e2.( {\hairpinShorten #'(-0.5 . -1.2) s8-\offset X-offset -1 \pp\< s s s \hairpinShorten #'(1.2 . 0) s\> s}>>
 	a4)\! r r
 % Bars 276 to 280
 	R2.*2
@@ -411,13 +411,13 @@ musicFagottoIIMvtI = \relative c {
 % Bars 341 to 345
 	r r a,(
 	e2\< dis4
-	e2 g4\!)~
-	g(\> fis\! d\fp~
+	e2 g4\!~
+	g\> fis\! d\fp~
 	\hairpinShorten #'(0 . -0.5) \after 8*5 \! d2.)\<
 % Bars 346 to 350
 	g2.\f
-	b2.-\offset X-offset -1.5 _\dimmarkup
-	\shape #'((0 . 0.5)(0 . -0.5)(0 . -0.5)(0 . 0.5)) Slur e4\p\>( d' cis 
+	b2.(-\offset X-offset -1.5 _\dimmarkup
+	e4\p\> d' cis 
 	b cis b\!
 	fis8)\pp r r4 r
 % Bars 351 to 355
@@ -425,7 +425,7 @@ musicFagottoIIMvtI = \relative c {
 	
 	
 	fis,8-.\f r g4.\fz( fis8)
-	e!-! fis-! g-! g-! fis-! e-! 
+	e-! fis-! g-! g-! fis-! e-! 
 % Bars 356 to 360
 	dis4-. b-. r
 	e8-! fis-! g-! g-! fis-! e-! 
@@ -447,7 +447,7 @@ musicFagottoIIMvtI = \relative c {
 % Bars 371 to 375
 	ais a2\fz
 	gis\fz g4~\fz
-	g fis2\fz \mark \default
+	g fis2\fz \markXoffset #-0.2 \mark \default
 	f4-. r r
 	R2.*3
 % Bars 376 to 380
@@ -478,7 +478,7 @@ musicFagottoIIMvtI = \relative c {
 	bes8\<-. a-. g-. f-. e-. a-.\! 
 	d,4 r8 d'(\f cis c)
 	c( b) b( bes) a( g)
-	fis4 r8 d'-.\< e-. fis-.
+	fis4 r8 d'-.\< e-. fis-.\!
 	g2\fz( fis8 e
 % Bars 401 to 405
 	d4) r r
@@ -549,7 +549,7 @@ musicFagottoIIMvtI = \relative c {
 % Bars 456 to 460
 	
 	
-	\mark \default
+	\markXoffset #-0.2 \mark \default
 	r4 r c-^\f
 	c-^ a8-. bes-. c4-^
 % Bars 461 to 465
@@ -586,13 +586,13 @@ musicFagottoIIMvtI = \relative c {
 	a~
 	a~
 	a2 d,4->~
-	\startMeasureCount d2.~
+	d2.~
 	d~
 % Bars 491 to 495
 	d~
 	d~
 	d~
-	d \stopMeasureCount 
+	d  
 	d'4.\ff-> bes8-. cis!-. d-.
 % Bars 496 to 500
 	d4.-> bes8-. cis!-. d-.
@@ -639,7 +639,7 @@ musicFagottoIIMvtI = \relative c {
 	R2.
 	d4 r r
 % Bars 536 to 540
-	d2.\ff~
+	d2.-\offset X-offset #-1 \ff~
 	d~
 	d~\>
 	d~
@@ -651,13 +651,13 @@ musicFagottoIIMvtI = \relative c {
 	d4 r r
 	R2.*1
 % Bars 546 to 550
-	R2.*5
+	\tempoXoffset #-2 R2.*5
 	
 	
 	
 	
 % Bars 551 to 555
-	\ni \mmrPos #-4 R2.
+	\ni \mmrPos #-6 R2.
 	\mmrPos #-4 R
 	\mmrPos #-4 R
 	\mmrPos #-4 R
